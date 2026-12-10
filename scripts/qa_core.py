@@ -28,6 +28,8 @@ SRC = {
     'elig': ("NRHA, Eligibility", "https://nrha.com/eligibility/"),
     'hof': ("NRHA, Hall of Fame", "https://nrha.com/hall-fame/"),
     'rhf': ("Reining Horse Foundation", "https://reiningfoundation.com/"),
+    'hof26': ("NRHA, 2026 Hall of Fame inductees", "https://nrha.com/news/national-reining-horse-association-announces-2026-hall-of-fame-inductees/"),
+    'lifeach': ("NRHA, Dan Huss and Duane Latimer Lifetime Achievement Award", "https://nrha.com/news/national-reining-horse-association-honors-dan-huss-and-duane-latimer-with-dale-wilkinson-lifetime-achievement-award/"),
 }
 
 CATS = {
@@ -41,6 +43,8 @@ CATS = {
     'membership': ("NRHA Membership and Programs", "Membership types, Non Pro status, the Apprentice, Buy A Pro, nomination and Sire & Dam programs."),
     'events': ("Events and History", "Dates and firsts from NRHA's published milestones."),
     'records': ("Million-Dollar Records", "Riders, owners, sires and dams on NRHA's Million-Dollar Earners lists."),
+    'riders': ("Riders and Trainers", "Leading riders and trainers, with each one's NRHA milestones, Hall of Fame status and earnings tiers."),
+    'horses': ("Stallions, Mares and Champions", "Great sires, dams and champions, with their NRHA milestones, Hall of Fame years and earnings tiers."),
     'youth': ("Youth, Entry Level and Para-Reining", "Youth classes, Short Stirrup, Entry Level, Green Reiner and Para-Reining."),
 }
 

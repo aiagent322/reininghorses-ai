@@ -1,6 +1,6 @@
 {
  "site": "reininghorses.ai",
- "count": 137,
+ "count": 165,
  "records": [
   {
    "id": "sport/what-is-reining",
@@ -2608,6 +2608,677 @@
     {
      "title": "NRHA, Million-Dollar Earners",
      "url": "https://nrha.com/million-dollar-earners/",
+     "type": "nrha"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "riders/tell-me-about-shawn-flarida",
+   "category": "Riders and Trainers",
+   "slug": "tell-me-about-shawn-flarida",
+   "url": "https://reininghorses.ai/qa/riders/tell-me-about-shawn-flarida/",
+   "question": "Tell me about Shawn Flarida",
+   "answer_short": "Shawn Flarida is a 2011 NRHA Hall of Fame inductee, the 2002 World Equestrian Games individual gold medalist and an $8 million rider on NRHA's earners page.",
+   "answer_full": "NRHA's Hall of Fame roster lists Shawn Flarida in the class of 2011. NRHA's Historic Milestones list the first-ever individual reining medalists at the World Equestrian Games in 2002 as Shawn Flarida, gold, Tom McCutcheon, silver, and Shawna Sapergia of Canada, bronze. The milestones call him the first Three Million Dollar Rider (2008), the first Four Million Dollar Rider (2010), NRHA's first Five Million Dollar Rider (2013) and its first Six Million Dollar Rider (2017). The Million-Dollar Earners page lists him at $1 million in 2003, $2 million in 2006, $3 million in 2008, $4 million in 2011, $5 million in 2013, $6 million in 2017, $7 million in 2022 and $8 million in 2026, so the two pages differ by a year on the $4 million mark. In 2008 the milestones say Wimpys Little Chic and Shawn Flarida became the first horse and rider to win the NRHA Open Futurity, the NRBC Open and the NRHA Open Derby consecutively. In 2012 Spooks Gotta Whiz won the Level 4 Open at the NRBC and the NRHA Derby with Flarida.",
+   "sources": [
+    {
+     "title": "NRHA, Hall of Fame",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Historic Milestones",
+     "url": "https://nrha.com/milestones/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Million-Dollar Earners",
+     "url": "https://nrha.com/million-dollar-earners/",
+     "type": "nrha"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "riders/tell-me-about-andrea-fappani",
+   "category": "Riders and Trainers",
+   "slug": "tell-me-about-andrea-fappani",
+   "url": "https://reininghorses.ai/qa/riders/tell-me-about-andrea-fappani/",
+   "question": "Tell me about Andrea Fappani",
+   "answer_short": "Andrea Fappani is a 2024 NRHA Hall of Fame inductee, the first international Open Futurity winner (2001) and the only $10 million rider on NRHA's earners page.",
+   "answer_full": "NRHA's Hall of Fame roster lists Andrea Fappani in the class of 2024. The milestones page says that in 2001 he became the first international rider to win the NRHA Open Futurity. The Million-Dollar Earners page lists him at $1 million in 2006, $2 million in 2010, $3 million in 2012, $4 million in 2015, $5 million in 2017, $6 million in 2020, $7 million in 2021, $8 million in 2023, $9 million in 2024 and $10 million in 2025, the only rider in its Ten Million Dollar table. The milestones page says he became NRHA's second Three Million Dollar Rider in 2012, the first member past $7 million in lifetime earnings in 2021 (making him the All Time Leading Rider), the first $8 million rider in 2023 and the first $9 million rider in 2024. The milestones also list All Bettss Are Off, ridden by Fappani and owned by Arcese Quarter Horses USA, as the 2020 NRHA Futurity Level 4 Open champion, winning $250,000.",
+   "sources": [
+    {
+     "title": "NRHA, Hall of Fame",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Historic Milestones",
+     "url": "https://nrha.com/milestones/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Million-Dollar Earners",
+     "url": "https://nrha.com/million-dollar-earners/",
+     "type": "nrha"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "riders/tell-me-about-tim-mcquay",
+   "category": "Riders and Trainers",
+   "slug": "tell-me-about-tim-mcquay",
+   "url": "https://reininghorses.ai/qa/riders/tell-me-about-tim-mcquay/",
+   "question": "Tell me about Tim McQuay",
+   "answer_short": "Tim McQuay is a 2000 NRHA Hall of Fame inductee and was the first Two Million Dollar Rider, in 2005. He took silver at the 2006 World Equestrian Games.",
+   "answer_full": "NRHA's Hall of Fame roster lists Tim McQuay in the class of 2000. The Million-Dollar Earners page lists him at $1 million in 1997, second only to Bill Horn, $2 million in 2005 and $3 million in 2012, and as a Million Dollar Owner in 2007. The milestones page says McQuay became the first Two Million Dollar Rider at the 2005 NRHA Futurity in Oklahoma City. At the 2006 FEI World Equestrian Games in Aachen, Germany, it lists him as the silver medalist after a runoff for gold. In 2008 the milestones say father and daughter Tim McQuay and Mandy McCutcheon won the Open and Non Pro divisions of the NRHA Futurity. They also list the 2015 Derby Level 4 Non Pro champion, Cade McCutcheon, on Custom Made Gun, owned by McQuay Stables Inc.",
+   "sources": [
+    {
+     "title": "NRHA, Hall of Fame",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Historic Milestones",
+     "url": "https://nrha.com/milestones/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Million-Dollar Earners",
+     "url": "https://nrha.com/million-dollar-earners/",
+     "type": "nrha"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "riders/tell-me-about-mandy-mccutcheon",
+   "category": "Riders and Trainers",
+   "slug": "tell-me-about-mandy-mccutcheon",
+   "url": "https://reininghorses.ai/qa/riders/tell-me-about-mandy-mccutcheon/",
+   "question": "Tell me about Mandy McCutcheon",
+   "answer_short": "Mandy McCutcheon is a 2011 NRHA Hall of Fame inductee and was the first Non Pro and first woman to become a Million Dollar Rider, in 2007.",
+   "answer_full": "NRHA's Hall of Fame roster lists Mandy McCutcheon in the class of 2011. The milestones page says that in 2007 she became the first non pro and first woman to reach Million Dollar Rider status, NRHA's tenth. The Million-Dollar Earners page lists her at $1 million in 2007, $2 million in 2014, $3 million in 2021 and $4 million in 2026, and as a Million Dollar Owner in 2016 and a Two Million Dollar Owner in 2022. The milestones say she and her father Tim McQuay won the Non Pro and Open divisions of the 2008 NRHA Futurity. In 2020 they list her as the Non Pro Level 4 Futurity champion on Shining at Nite, a title that paid $60,000.",
+   "sources": [
+    {
+     "title": "NRHA, Hall of Fame",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Historic Milestones",
+     "url": "https://nrha.com/milestones/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Million-Dollar Earners",
+     "url": "https://nrha.com/million-dollar-earners/",
+     "type": "nrha"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "riders/tell-me-about-tom-mccutcheon",
+   "category": "Riders and Trainers",
+   "slug": "tell-me-about-tom-mccutcheon",
+   "url": "https://reininghorses.ai/qa/riders/tell-me-about-tom-mccutcheon/",
+   "question": "Tell me about Tom McCutcheon",
+   "answer_short": "Tom McCutcheon is a 2026 NRHA Hall of Fame inductee, a two-time World Equestrian Games team gold medalist and a Two Million Dollar Rider and Owner.",
+   "answer_full": "NRHA's 2026 Hall of Fame announcement lists Tom McCutcheon among the inductees. It calls him a two-time World Equestrian Games Team Gold Medalist, an Individual World Champion, an NRHA Two Million Dollar Rider and Two Million Dollar Owner, an AQHA World Champion and an NRBC Champion. The announcement says he was instrumental in creating the National Reining Breeders Classic, co-founded the Legacy Sale, served multiple terms on the NRHA Executive Committee and Board of Directors, and helped develop the NRHA Foal Nomination Program. NRHA's milestones list him as the silver medalist in the first individual reining medals at the 2002 World Equestrian Games and the gold medalist, on Gunners Special Nite, at the 2010 games in Lexington, Kentucky. The earners page lists him at $1 million as a rider in 2006 and $2 million in 2022, and as an owner at $1 million in 2017 and $2 million in 2023.",
+   "sources": [
+    {
+     "title": "NRHA, 2026 Hall of Fame inductees",
+     "url": "https://nrha.com/news/national-reining-horse-association-announces-2026-hall-of-fame-inductees/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Historic Milestones",
+     "url": "https://nrha.com/milestones/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Million-Dollar Earners",
+     "url": "https://nrha.com/million-dollar-earners/",
+     "type": "nrha"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "riders/tell-me-about-cade-mccutcheon",
+   "category": "Riders and Trainers",
+   "slug": "tell-me-about-cade-mccutcheon",
+   "url": "https://reininghorses.ai/qa/riders/tell-me-about-cade-mccutcheon/",
+   "question": "Tell me about Cade McCutcheon",
+   "answer_short": "Cade McCutcheon is a $3 million rider on NRHA's earners page who, at 15, became the youngest NRHA Derby Level 4 Non Pro champion in 2015.",
+   "answer_full": "The Million-Dollar Earners page lists Cade McCutcheon at $1 million in 2019, $2 million in 2023 and $3 million in 2025. NRHA's milestones say that in 2015 Cade McCutcheon, 15, became the youngest NRHA Derby Level 4 Non Pro champion, on Custom Made Gun, owned by McQuay Stables Inc. NRHA's pages read here do not give his Hall of Fame status or other biography.",
+   "sources": [
+    {
+     "title": "NRHA, Historic Milestones",
+     "url": "https://nrha.com/milestones/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Million-Dollar Earners",
+     "url": "https://nrha.com/million-dollar-earners/",
+     "type": "nrha"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "riders/tell-me-about-casey-deary",
+   "category": "Riders and Trainers",
+   "slug": "tell-me-about-casey-deary",
+   "url": "https://reininghorses.ai/qa/riders/tell-me-about-casey-deary/",
+   "question": "Tell me about Casey Deary",
+   "answer_short": "Casey Deary is listed at $6 million on NRHA's earners page, rode the 2021 Futurity champion Ten Thirty and rode Down Right Amazing past $1 million in earnings.",
+   "answer_full": "The Million-Dollar Earners page lists Casey Deary at $1 million in 2015, $2 million in 2020, $3 million in 2022, $4 million in 2023 and both $5 million and $6 million in 2025. NRHA's milestones say that in 2021 the Futurity Level 4 Open championship paid $350,000 for the first time, won by Ten Thirty and Casey L. Deary for Rancho El Fortin. In 2025 they say Down Right Amazing, ridden by Casey Deary, became the first horse in NRHA history to cross $1 million in total earnings.",
+   "sources": [
+    {
+     "title": "NRHA, Historic Milestones",
+     "url": "https://nrha.com/milestones/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Million-Dollar Earners",
+     "url": "https://nrha.com/million-dollar-earners/",
+     "type": "nrha"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "riders/tell-me-about-craig-schmersal",
+   "category": "Riders and Trainers",
+   "slug": "tell-me-about-craig-schmersal",
+   "url": "https://reininghorses.ai/qa/riders/tell-me-about-craig-schmersal/",
+   "question": "Tell me about Craig Schmersal",
+   "answer_short": "Craig Schmersal is a $5 million rider on NRHA's earners page, listed in 2023, and won individual silver at the 2010 World Equestrian Games.",
+   "answer_full": "The Million-Dollar Earners page lists Craig Schmersal at $1 million in 2005, $2 million in 2010, $3 million in 2014, $4 million in 2018 and $5 million in 2023. NRHA's milestones list the 2010 individual medalists at the FEI World Equestrian Games in Lexington, Kentucky as Tom McCutcheon on Gunners Special Nite, gold, Craig Schmersal on Mister Montana Nic, silver, and Duane Latimer on Dun Playin Tag, bronze.",
+   "sources": [
+    {
+     "title": "NRHA, Historic Milestones",
+     "url": "https://nrha.com/milestones/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Million-Dollar Earners",
+     "url": "https://nrha.com/million-dollar-earners/",
+     "type": "nrha"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "riders/tell-me-about-jason-vanlandingham",
+   "category": "Riders and Trainers",
+   "slug": "tell-me-about-jason-vanlandingham",
+   "url": "https://reininghorses.ai/qa/riders/tell-me-about-jason-vanlandingham/",
+   "question": "Tell me about Jason Vanlandingham",
+   "answer_short": "Jason Vanlandingham is a $5 million rider on NRHA's earners page and won all three major North American events with Not Ruf At All and A Vintage Smoke.",
+   "answer_full": "The Million-Dollar Earners page lists Jason Vanlandingham at $1 million in 2015, $2 million in 2020, $3 million in 2023, $4 million in 2024 and $5 million in 2025. NRHA's milestones say Not Ruf At All and Vanlandingham won the 2016 NRBC Level 4 Open with a 231, one of the highest scores in NRBC history, completing a trifecta of major-event Level 4 Open wins. In 2020 they say he crossed the Two Million Dollar Rider mark at the NRHA Derby on A Vintage Smoke, and that the pair were crowned champion of all three major North American events.",
+   "sources": [
+    {
+     "title": "NRHA, Historic Milestones",
+     "url": "https://nrha.com/milestones/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Million-Dollar Earners",
+     "url": "https://nrha.com/million-dollar-earners/",
+     "type": "nrha"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "riders/tell-me-about-jordan-larson",
+   "category": "Riders and Trainers",
+   "slug": "tell-me-about-jordan-larson",
+   "url": "https://reininghorses.ai/qa/riders/tell-me-about-jordan-larson/",
+   "question": "Tell me about Jordan Larson",
+   "answer_short": "Jordan Larson is a $3 million rider on NRHA's earners page, listed in 2023, and rode Spooks Gotta Whiz to the 2010 NRHA Futurity Open championship.",
+   "answer_full": "The Million-Dollar Earners page lists Jordan Larson at $1 million in 2011, $2 million in 2015 and $3 million in 2023. NRHA's milestones say Spooks Gotta Whiz won the NRHA Futurity Open Championship in 2010 with Jordan Larson, then won the Level 4 Open at the NRBC and the NRHA Derby in 2012 with Shawn Flarida, the first stallion to win all three of NRHA's major North American events.",
+   "sources": [
+    {
+     "title": "NRHA, Historic Milestones",
+     "url": "https://nrha.com/milestones/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Million-Dollar Earners",
+     "url": "https://nrha.com/million-dollar-earners/",
+     "type": "nrha"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "riders/tell-me-about-duane-latimer",
+   "category": "Riders and Trainers",
+   "slug": "tell-me-about-duane-latimer",
+   "url": "https://reininghorses.ai/qa/riders/tell-me-about-duane-latimer/",
+   "question": "Tell me about Duane Latimer",
+   "answer_short": "Duane Latimer is a Canadian horseman, 2006 World Equestrian Games individual gold medalist, Two Million Dollar Rider and 2026 Dale Wilkinson award recipient.",
+   "answer_full": "NRHA's August 2026 announcement names Duane Latimer a 2026 recipient of the Dale Wilkinson Lifetime Achievement Award, with Dan Huss. It says he was raised in a horse family in Canada, helped establish reining as an international sport over a career of more than four decades across North America and Europe, and is an NRHA Futurity Champion, NRHA Two Million Dollar Rider, AQHA World Champion and World Equestrian Games medalist. NRHA's milestones list him as the 2003 rider of The Great Whiz for the first $175,000 Open Futurity paycheck, the gold medalist at the 2006 World Equestrian Games in Aachen after a runoff, and the 2010 bronze medalist on Dun Playin Tag. The earners page lists him at $1 million in 2003 and $2 million in 2014.",
+   "sources": [
+    {
+     "title": "NRHA, Dan Huss and Duane Latimer Lifetime Achievement Award",
+     "url": "https://nrha.com/news/national-reining-horse-association-honors-dan-huss-and-duane-latimer-with-dale-wilkinson-lifetime-achievement-award/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Historic Milestones",
+     "url": "https://nrha.com/milestones/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Million-Dollar Earners",
+     "url": "https://nrha.com/million-dollar-earners/",
+     "type": "nrha"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "riders/tell-me-about-dan-huss",
+   "category": "Riders and Trainers",
+   "slug": "tell-me-about-dan-huss",
+   "url": "https://reininghorses.ai/qa/riders/tell-me-about-dan-huss/",
+   "question": "Tell me about Dan Huss",
+   "answer_short": "Dan Huss is a 2026 Dale Wilkinson Lifetime Achievement recipient, a 2018 World Equestrian Games team gold and individual silver medalist and an educator.",
+   "answer_full": "NRHA's August 2026 announcement says Dan Huss attended Findlay College in 1979, where he studied under Dale Wilkinson, and later spent 19 years on the faculty of what is now the University of Findlay. It lists the 1987 NRHA Futurity Limited Open Championship, the 2018 World Equestrian Games Team Gold Medal and Individual Silver Medal and the 2021 NRHA Futurity Professionals Tournament Championship among his accomplishments. It also says his bridleless run at the 2018 AQHA World Championship Show, after an equipment malfunction, became one of the sport's most widely shared moments.",
+   "sources": [
+    {
+     "title": "NRHA, Dan Huss and Duane Latimer Lifetime Achievement Award",
+     "url": "https://nrha.com/news/national-reining-horse-association-honors-dan-huss-and-duane-latimer-with-dale-wilkinson-lifetime-achievement-award/",
+     "type": "nrha"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "riders/tell-me-about-bob-loomis",
+   "category": "Riders and Trainers",
+   "slug": "tell-me-about-bob-loomis",
+   "url": "https://reininghorses.ai/qa/riders/tell-me-about-bob-loomis/",
+   "question": "Tell me about Bob Loomis",
+   "answer_short": "NRHA's Hall of Fame roster lists Bob Loomis in the class of 1992. The NRHA pages read give no biography beyond that listing.",
+   "answer_full": "NRHA's Hall of Fame roster lists Bob Loomis in the class of 1992, in its people section. The Million-Dollar Earners tables and the milestones page do not name him, and no NRHA page read for this site carries a biography. Because of that, this page states nothing else about him. The video titles below are the added context.",
+   "sources": [
+    {
+     "title": "NRHA, Hall of Fame",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "riders/tell-me-about-bill-horn",
+   "category": "Riders and Trainers",
+   "slug": "tell-me-about-bill-horn",
+   "url": "https://reininghorses.ai/qa/riders/tell-me-about-bill-horn/",
+   "question": "Tell me about Bill Horn",
+   "answer_short": "Bill Horn was inducted into the NRHA Hall of Fame in 1992 and, per NRHA's milestones, was named the first Million Dollar Rider in 1995 at the Futurity.",
+   "answer_full": "NRHA's Hall of Fame roster lists Bill Horn in the class of 1992. NRHA's Million-Dollar Earners page says he was one of the sport's founding members and leading riders, and the first person to win over $1,000,000 in NRHA competition, in 1995. The milestones page says he was named the first Million Dollar Rider at the NRHA Futurity in Oklahoma City. The roster also lists Paul Horn in the class of 1988. The NRHA pages read do not say whether they are related.",
+   "sources": [
+    {
+     "title": "NRHA, Hall of Fame",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Historic Milestones",
+     "url": "https://nrha.com/milestones/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Million-Dollar Earners",
+     "url": "https://nrha.com/million-dollar-earners/",
+     "type": "nrha"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "horses/tell-me-about-topsail-whiz",
+   "category": "Stallions, Mares and Champions",
+   "slug": "tell-me-about-topsail-whiz",
+   "url": "https://reininghorses.ai/qa/horses/tell-me-about-topsail-whiz/",
+   "question": "Tell me about Topsail Whiz",
+   "answer_short": "Topsail Whiz, a 2003 NRHA Hall of Fame horse by Topsail Cody, was the first sire to reach $12 million in earnings and is listed at $13 million in 2024.",
+   "answer_full": "NRHA's Hall of Fame roster lists Topsail Whiz in the class of 2003. The Million-Dollar Earners page shows him by Topsail Cody out of Jeanie Whiz Bar, listed at $1 million as a sire in 2001 and at $13 million in 2024. NRHA's milestones track him as a sire: Two Million Dollar Sire in 2003, NRHA's number one Leading Sire in 2008, the first Seven Million Dollar Sire in 2010, the first Eight Million in 2011, the first Nine Million in 2012, the first Ten Million in 2014, the first 11 Million in 2016 and the first 12 Million in 2018. The milestones also say his son Conquistador Whiz became NRHA's 20th Million Dollar Sire in 2011 and its first third-generation Million Dollar Sire, since both his sire Topsail Whiz and grandsire Topsail Cody also earned that status.",
+   "sources": [
+    {
+     "title": "NRHA, Hall of Fame",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Historic Milestones",
+     "url": "https://nrha.com/milestones/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Million-Dollar Earners",
+     "url": "https://nrha.com/million-dollar-earners/",
+     "type": "nrha"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "horses/tell-me-about-gunnatrashya",
+   "category": "Stallions, Mares and Champions",
+   "slug": "tell-me-about-gunnatrashya",
+   "url": "https://reininghorses.ai/qa/horses/tell-me-about-gunnatrashya/",
+   "question": "Tell me about Gunnatrashya",
+   "answer_short": "Gunnatrashya, by Gunner out of Natrasha, is a 2023 NRHA Hall of Fame horse and the only sire listed at $18 million on NRHA's earners page, in 2026.",
+   "answer_full": "NRHA's Hall of Fame roster lists Gunnatrashya in the class of 2023. The Million-Dollar Earners page shows him by Gunner out of Natrasha and lists him at $1 million as a sire in 2017, $5 million in 2021, $10 million in 2023, $15 million in 2025 and $18 million in 2026. He is the only sire in its Seventeen and Eighteen Million Dollar tables.",
+   "sources": [
+    {
+     "title": "NRHA, Hall of Fame",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Million-Dollar Earners",
+     "url": "https://nrha.com/million-dollar-earners/",
+     "type": "nrha"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "horses/tell-me-about-gunner",
+   "category": "Stallions, Mares and Champions",
+   "slug": "tell-me-about-gunner",
+   "url": "https://reininghorses.ai/qa/horses/tell-me-about-gunner/",
+   "question": "Tell me about Gunner",
+   "answer_short": "Gunner, by Colonelfourfreckle out of Katie Gun, is a 2003 NRHA Hall of Fame horse and the first $15 million sire, listed at $16 million in 2026.",
+   "answer_full": "NRHA's Hall of Fame roster lists Gunner in the class of 2003. The Million-Dollar Earners page shows him by Colonelfourfreckle out of Katie Gun and lists him at $1 million as a sire in 2007 and at $16 million in 2026. NRHA's milestones say Gunner became NRHA's first 15 Million Dollar Sire in 2024. His son Gunnatrashya is listed above him at $18 million.",
+   "sources": [
+    {
+     "title": "NRHA, Hall of Fame",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Historic Milestones",
+     "url": "https://nrha.com/milestones/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Million-Dollar Earners",
+     "url": "https://nrha.com/million-dollar-earners/",
+     "type": "nrha"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "horses/tell-me-about-spooks-gotta-whiz",
+   "category": "Stallions, Mares and Champions",
+   "slug": "tell-me-about-spooks-gotta-whiz",
+   "url": "https://reininghorses.ai/qa/horses/tell-me-about-spooks-gotta-whiz/",
+   "question": "Tell me about Spooks Gotta Whiz",
+   "answer_short": "Spooks Gotta Whiz is a 2022 NRHA Hall of Fame horse and the first stallion to win the Futurity, Derby and NRBC, and is listed at $16 million as a sire.",
+   "answer_full": "NRHA's Hall of Fame roster lists Spooks Gotta Whiz in the class of 2022. The Million-Dollar Earners page shows him by Spooks Gotta Gun out of Prettywhizprettydoes, listed at $1 million as a sire in 2018 and $16 million in 2026. NRHA's milestones say he won the NRHA Futurity Open Championship in 2010 with Jordan Larson, then the Level 4 Open at the NRBC and the NRHA Derby in 2012 with Shawn Flarida, and call him the first stallion to win all three of NRHA's major North American events.",
+   "sources": [
+    {
+     "title": "NRHA, Hall of Fame",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Historic Milestones",
+     "url": "https://nrha.com/milestones/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Million-Dollar Earners",
+     "url": "https://nrha.com/million-dollar-earners/",
+     "type": "nrha"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "horses/tell-me-about-wimpys-little-chic",
+   "category": "Stallions, Mares and Champions",
+   "slug": "tell-me-about-wimpys-little-chic",
+   "url": "https://reininghorses.ai/qa/horses/tell-me-about-wimpys-little-chic/",
+   "question": "Tell me about Wimpys Little Chic",
+   "answer_short": "Wimpys Little Chic, a 2012 NRHA Hall of Fame horse, swept the Futurity, NRBC and Derby in 2008 with Shawn Flarida and became the first $2 million dam.",
+   "answer_full": "NRHA's Hall of Fame roster lists Wimpys Little Chic in the class of 2012. The Million-Dollar Earners page shows her by Wimpys Little Step out of Collena Chic Olena. NRHA's milestones say she and Shawn Flarida were the first horse and rider to win the NRHA Open Futurity, NRBC Open and NRHA Open Derby consecutively (2008), that she was the first horse past $400,000 in lifetime earnings (2009) and the first past $500,000 (2010), ridden by Flarida and owned by Arcese Quarter Horses USA. As a broodmare, the earners page lists her at $1 million in 2020 and $2 million in 2024. The milestones page says she became the first $2 Million Dam in 2023, so the two pages differ by a year.",
+   "sources": [
+    {
+     "title": "NRHA, Hall of Fame",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Historic Milestones",
+     "url": "https://nrha.com/milestones/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Million-Dollar Earners",
+     "url": "https://nrha.com/million-dollar-earners/",
+     "type": "nrha"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "horses/tell-me-about-wimpys-little-step",
+   "category": "Stallions, Mares and Champions",
+   "slug": "tell-me-about-wimpys-little-step",
+   "url": "https://reininghorses.ai/qa/horses/tell-me-about-wimpys-little-step/",
+   "question": "Tell me about Wimpys Little Step",
+   "answer_short": "Wimpys Little Step is a 2011 NRHA Hall of Fame horse by Nu Chex To Cash, listed at $14 million as a sire in 2026 and sire of Wimpys Little Chic.",
+   "answer_full": "NRHA's Hall of Fame roster lists Wimpys Little Step in the class of 2011. The Million-Dollar Earners page shows him by Nu Chex To Cash out of Leolita Step, listed at $1 million as a sire in 2008 and $14 million in 2026. NRHA's milestones call him the youngest Two Million Dollar Sire to that date in 2010, the youngest Four Million Dollar Sire in 2012 and a Five Million Dollar Sire in 2013. The earners page shows Wimpys Little Chic as his daughter.",
+   "sources": [
+    {
+     "title": "NRHA, Hall of Fame",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Historic Milestones",
+     "url": "https://nrha.com/milestones/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Million-Dollar Earners",
+     "url": "https://nrha.com/million-dollar-earners/",
+     "type": "nrha"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "horses/tell-me-about-magnum-chic-dream",
+   "category": "Stallions, Mares and Champions",
+   "slug": "tell-me-about-magnum-chic-dream",
+   "url": "https://reininghorses.ai/qa/horses/tell-me-about-magnum-chic-dream/",
+   "question": "Tell me about Magnum Chic Dream",
+   "answer_short": "Magnum Chic Dream is a 2016 NRHA Hall of Fame horse by Smart Chic Olena, listed at $1 million as a sire in 2010 and at $15 million in 2026.",
+   "answer_full": "NRHA's Hall of Fame roster lists Magnum Chic Dream in the class of 2016. The Million-Dollar Earners page shows him by Smart Chic Olena out of Sailin Barbee. It lists him as a sire at $1 million in 2010, $5 million in 2018, $10 million in 2023 and $15 million in 2026. NRHA's milestones do not mention him.",
+   "sources": [
+    {
+     "title": "NRHA, Hall of Fame",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Million-Dollar Earners",
+     "url": "https://nrha.com/million-dollar-earners/",
+     "type": "nrha"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "horses/tell-me-about-smart-spook",
+   "category": "Stallions, Mares and Champions",
+   "slug": "tell-me-about-smart-spook",
+   "url": "https://reininghorses.ai/qa/horses/tell-me-about-smart-spook/",
+   "question": "Tell me about Smart Spook",
+   "answer_short": "Smart Spook is a 2015 NRHA Hall of Fame horse by Smart Chic Olena out of Sugarplum Spook, listed at $9 million as a sire in 2025.",
+   "answer_full": "NRHA's Hall of Fame roster lists Smart Spook in the class of 2015. The Million-Dollar Earners page shows him by Smart Chic Olena out of Sugarplum Spook, listed at $1 million as a sire in 2012, $5 million in 2018 and $9 million in 2025. NRHA's milestones do not mention him.",
+   "sources": [
+    {
+     "title": "NRHA, Hall of Fame",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Million-Dollar Earners",
+     "url": "https://nrha.com/million-dollar-earners/",
+     "type": "nrha"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "horses/tell-me-about-hollywood-dun-it",
+   "category": "Stallions, Mares and Champions",
+   "slug": "tell-me-about-hollywood-dun-it",
+   "url": "https://reininghorses.ai/qa/horses/tell-me-about-hollywood-dun-it/",
+   "question": "Tell me about Hollywood Dun It",
+   "answer_short": "Hollywood Dun It, a 2000 NRHA Hall of Fame horse by Hollywood Jac 86, was the first $3 million sire and the first $5 million sire, and is listed to $6 million.",
+   "answer_full": "NRHA's Hall of Fame roster lists Hollywood Dun It in the class of 2000. The Million-Dollar Earners page shows him by Hollywood Jac 86 out of Blossom Berry, listed at $1 million as a sire in 1997 and $6 million in 2010. NRHA's milestones say Hollywood Dun It became the first Three Million Dollar Sire in 2002 and the first NRHA Five Million Dollar Sire in 2007.",
+   "sources": [
+    {
+     "title": "NRHA, Hall of Fame",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Historic Milestones",
+     "url": "https://nrha.com/milestones/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Million-Dollar Earners",
+     "url": "https://nrha.com/million-dollar-earners/",
+     "type": "nrha"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "horses/tell-me-about-ebony-shines",
+   "category": "Stallions, Mares and Champions",
+   "slug": "tell-me-about-ebony-shines",
+   "url": "https://reininghorses.ai/qa/horses/tell-me-about-ebony-shines/",
+   "question": "Tell me about Ebony Shines",
+   "answer_short": "Ebony Shines, by Shining Spark out of Ebony Whiz, is a 2016 NRHA Hall of Fame horse and was named NRHA's first Million Dollar Dam in 2018.",
+   "answer_full": "NRHA's Hall of Fame roster lists Ebony Shines in the class of 2016. NRHA's milestones list her as the first Million Dollar Dam in 2018, and the Million Dollar Dams table starts with her, by Shining Spark out of Ebony Whiz. NRHA's pages read give no other biography for her.",
+   "sources": [
+    {
+     "title": "NRHA, Hall of Fame",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Historic Milestones",
+     "url": "https://nrha.com/milestones/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Million-Dollar Earners",
+     "url": "https://nrha.com/million-dollar-earners/",
+     "type": "nrha"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "horses/tell-me-about-custom-crome",
+   "category": "Stallions, Mares and Champions",
+   "slug": "tell-me-about-custom-crome",
+   "url": "https://reininghorses.ai/qa/horses/tell-me-about-custom-crome/",
+   "question": "Tell me about Custom Crome",
+   "answer_short": "Custom Crome, by Chrome Plated Jac out of Another Greyhound, is a 2009 NRHA Hall of Fame horse listed at $4 million as a sire in 2016.",
+   "answer_full": "NRHA's Hall of Fame roster lists Custom Crome in the class of 2009. The Million-Dollar Earners page shows him by Chrome Plated Jac out of Another Greyhound, listed at $1 million as a sire in 2005, $2 million in 2009, $3 million in 2012 and $4 million in 2016. NRHA's milestones do not mention him.",
+   "sources": [
+    {
+     "title": "NRHA, Hall of Fame",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Million-Dollar Earners",
+     "url": "https://nrha.com/million-dollar-earners/",
+     "type": "nrha"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "horses/tell-me-about-not-ruf-at-all",
+   "category": "Stallions, Mares and Champions",
+   "slug": "tell-me-about-not-ruf-at-all",
+   "url": "https://reininghorses.ai/qa/horses/tell-me-about-not-ruf-at-all/",
+   "question": "Tell me about Not Ruf At All",
+   "answer_short": "Not Ruf At All, by A Sparkling Vintage, won the Futurity, Derby and NRBC Level 4 Opens with Jason Vanlandingham and is listed at $2 million as a sire.",
+   "answer_full": "NRHA's milestones say Not Ruf At All and Jason Vanlandingham won the 2016 NRBC Level 4 Open with a score of 231, one of the highest in NRBC history, completing a trifecta of major-event Level 4 Open wins. The milestones name the three wins as the 2013 NRHA Futurity, the 2014 NRHA Derby and the NRBC. The Million-Dollar Earners page shows him by A Sparkling Vintage out of All Ruffed Up, listed at $1 million as a sire in 2021 and $2 million in 2024.",
+   "sources": [
+    {
+     "title": "NRHA, Historic Milestones",
+     "url": "https://nrha.com/milestones/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Million-Dollar Earners",
+     "url": "https://nrha.com/million-dollar-earners/",
+     "type": "nrha"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "horses/tell-me-about-a-vintage-smoke",
+   "category": "Stallions, Mares and Champions",
+   "slug": "tell-me-about-a-vintage-smoke",
+   "url": "https://reininghorses.ai/qa/horses/tell-me-about-a-vintage-smoke/",
+   "question": "Tell me about A Vintage Smoke",
+   "answer_short": "A Vintage Smoke, by A Sparkling Vintage, was crowned champion of all three major North American events with Jason Vanlandingham in 2020.",
+   "answer_full": "NRHA's milestones say that at the 2020 NRHA Derby, Jason Vanlandingham crossed the Two Million Dollar Rider milestone on A Vintage Smoke, which helped push his sire A Sparkling Vintage over the Two Million Dollar Sire mark, and that the pair were crowned champion of all three major North American events. The Million-Dollar Earners page shows him by A Sparkling Vintage out of Lady Smoke Peppy, listed at $1 million as a sire in 2026.",
+   "sources": [
+    {
+     "title": "NRHA, Historic Milestones",
+     "url": "https://nrha.com/milestones/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Million-Dollar Earners",
+     "url": "https://nrha.com/million-dollar-earners/",
+     "type": "nrha"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "horses/tell-me-about-down-right-amazing",
+   "category": "Stallions, Mares and Champions",
+   "slug": "tell-me-about-down-right-amazing",
+   "url": "https://reininghorses.ai/qa/horses/tell-me-about-down-right-amazing/",
+   "question": "Tell me about Down Right Amazing",
+   "answer_short": "Down Right Amazing, ridden by Casey Deary, became the highest-earning horse in NRHA history in 2024 and the first to cross $1 million in total earnings in 2025.",
+   "answer_full": "NRHA's milestones list two entries: in 2024 Down Right Amazing became the highest-earning horse in NRHA history, and in 2025 Down Right Amazing, ridden by Casey Deary, became the first horse in NRHA history to cross $1 million in total earnings. The earners page names no horse at the $1 million level in these tables, and NRHA's pages read give no breeding or other biography.",
+   "sources": [
+    {
+     "title": "NRHA, Historic Milestones",
+     "url": "https://nrha.com/milestones/",
      "type": "nrha"
     }
    ],
