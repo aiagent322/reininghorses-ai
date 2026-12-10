@@ -17,7 +17,36 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "oGUshv-PmDY",
+     "title": "What Is Reining ?",
+     "channel": "Monta americana reining",
+     "status": "approved",
+     "fit": "explainer 'What Is Reining?'"
+    },
+    {
+     "id": "EBO0PvZZTcY",
+     "title": "Reining 101 - Andrea Fappani",
+     "channel": "Equestrian Life",
+     "status": "approved",
+     "fit": "'Reining 101' with Andrea Fappani"
+    },
+    {
+     "id": "bJ_TmT4L0Xg",
+     "title": "What are the differences between reining, cutting and cow horse?",
+     "channel": "Ag-Gear",
+     "status": "approved",
+     "fit": "reining vs cutting vs cow horse explainer"
+    },
+    {
+     "id": "uBCVUObtH8k",
+     "title": "Reining 101 | The Last Cowboy | Paramount Network",
+     "channel": "Yellowstone Universe",
+     "status": "approved",
+     "fit": "'Reining 101' explainer (Yellowstone Universe)"
+    }
+   ]
   },
   {
    "id": "sport/where-reining-came-from",
@@ -83,7 +112,22 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "FutKLB4QN2M",
+     "title": "NRHA History Trivia",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "'NRHA History Trivia'"
+    },
+    {
+     "id": "6JQ7oOYSIjI",
+     "title": "NRHA Futurity event celebrates 60 years",
+     "channel": "KOCO 5 News",
+     "status": "approved",
+     "fit": "news feature: NRHA Futurity celebrates 60 years"
+    }
+   ]
   },
   {
    "id": "sport/how-big-is-nrha",
@@ -122,7 +166,22 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "JEteppOwBRc",
+     "title": "The rules of Reining | FEI World Equestrian Games™ Tryon 2018",
+     "channel": "FEI",
+     "status": "approved",
+     "fit": "FEI 'The rules of Reining' (FEI WEG Tryon 2018); not an Olympic video"
+    },
+    {
+     "id": "8tzdOo6c54w",
+     "title": "Reining Presentation",
+     "channel": "FEI",
+     "status": "approved",
+     "fit": "FEI 'Reining Presentation'"
+    }
+   ]
   },
   {
    "id": "sport/where-is-nrha-headquartered",
@@ -188,7 +247,43 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "Koj8s6tqnpQ",
+     "title": "2024 NRHA Derby Freestyle Champion Taylor Zimmerman & Its All About Ruf",
+     "channel": "National Reining Horse Association",
+     "status": "approved",
+     "fit": "NRHA: 2024 Derby Freestyle Champion"
+    },
+    {
+     "id": "4SgO6uGxqXk",
+     "title": "Horse of the West: 2018 NRHA Futurity Freestyle",
+     "channel": "Horse Of The West tv",
+     "status": "approved",
+     "fit": "Horse of the West: 2018 NRHA Futurity Freestyle"
+    },
+    {
+     "id": "CR2xWFbwIz4",
+     "title": "Horse of the West 2019 NRHA Futurity Freestyle",
+     "channel": "Horse Of The West tv",
+     "status": "approved",
+     "fit": "Horse of the West: 2019 NRHA Futurity Freestyle"
+    },
+    {
+     "id": "uGRVhHN60wI",
+     "title": "Stacey Westfall 2007 NRHA Futurity Invitational Freestyle",
+     "channel": "stopaslidin86",
+     "status": "approved",
+     "fit": "Stacy Westfall 2007 NRHA Futurity Invitational Freestyle (repost)"
+    },
+    {
+     "id": "CnRB6WMdGB0",
+     "title": "The Run For A Million: Andrea Fappani's Bridleless Freestyle Run With Custom Spook",
+     "channel": "Quarter Horse News",
+     "status": "approved",
+     "fit": "QHN: Andrea Fappani bridleless freestyle"
+    }
+   ]
   },
   {
    "id": "sport/does-nrha-have-an-animal-welfare-policy",
@@ -237,7 +332,36 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "zCqAmU95bno",
+     "title": "How does scoring work at a reining competition?",
+     "channel": "Ag-Gear",
+     "status": "approved",
+     "fit": "explainer: how scoring works"
+    },
+    {
+     "id": "47gdCYRc81Y",
+     "title": "HOW JUDGES SCORE REINING #shorts #reining #horses",
+     "channel": "Jim Greendyk Performance Horses",
+     "status": "approved",
+     "fit": "short: how judges score reining"
+    },
+    {
+     "id": "QRYtMhjb7A4",
+     "title": "UNL Horse Judging - Judging Reining",
+     "channel": "Kathy Anderson",
+     "status": "approved",
+     "fit": "UNL: Judging Reining"
+    },
+    {
+     "id": "zeIuXHB3zk8",
+     "title": "Maneuvers & Spreads: How Reining Judges scored the NRHA Futurity",
+     "channel": "Cowboy Office ",
+     "status": "approved",
+     "fit": "Cowboy Office: how judges scored the Futurity maneuvers (1h18)"
+    }
+   ]
   },
   {
    "id": "scoring/what-does-a-70-mean-in-reining",
@@ -259,7 +383,15 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "zCqAmU95bno",
+     "title": "How does scoring work at a reining competition?",
+     "channel": "Ag-Gear",
+     "status": "approved",
+     "fit": "explainer: how scoring works"
+    }
+   ]
   },
   {
    "id": "scoring/what-is-a-maneuver-score",
@@ -276,7 +408,29 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "HZr6VrZaWWg",
+     "title": "How a Set of Circles are Judged in Reining",
+     "channel": "Equestrian Life",
+     "status": "approved",
+     "fit": "explainer: how a set of circles is judged"
+    },
+    {
+     "id": "uQagjywrliQ",
+     "title": "Reining:  How is a Spin Judged",
+     "channel": "Equestrian Life",
+     "status": "approved",
+     "fit": "explainer: how a spin is judged"
+    },
+    {
+     "id": "aIKL0_Ww7A4",
+     "title": "Reining:  How a Stop is Judged",
+     "channel": "Equestrian Life",
+     "status": "approved",
+     "fit": "explainer: how a stop is judged"
+    }
+   ]
   },
   {
    "id": "scoring/what-do-reining-judges-reward",
@@ -293,7 +447,36 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "2Yb4oOTfjBU",
+     "title": "What the judge wants to see - Reining with Jan Boogaerts Part 1",
+     "channel": "equinestream",
+     "status": "approved",
+     "fit": "judge perspective, part 1"
+    },
+    {
+     "id": "TbGIff9uAow",
+     "title": "What the judge wants to see - Reining with Jan Boogaerts Part 2",
+     "channel": "equinestream",
+     "status": "approved",
+     "fit": "judge perspective, part 2"
+    },
+    {
+     "id": "FpktXVtvEK4",
+     "title": "Circle Tips in Reining Judges Tips with Morgan Lybbert",
+     "channel": "Stock Horse of Texas Association",
+     "status": "approved",
+     "fit": "judge tips: circles"
+    },
+    {
+     "id": "lDT2SShu7h0",
+     "title": "Ann Salmon Anderman – How to Read Your Judges Sheet",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "how to read your judges sheet"
+    }
+   ]
   },
   {
    "id": "scoring/when-did-nrha-start-scoring-maneuvers",
@@ -583,7 +766,15 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "lDT2SShu7h0",
+     "title": "Ann Salmon Anderman – How to Read Your Judges Sheet",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "how to read your judges sheet"
+    }
+   ]
   },
   {
    "id": "penalties/what-earns-a-no-score-in-reining",
@@ -634,7 +825,22 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "zCqAmU95bno",
+     "title": "How does scoring work at a reining competition?",
+     "channel": "Ag-Gear",
+     "status": "approved",
+     "fit": "explainer: how scoring works"
+    },
+    {
+     "id": "QRYtMhjb7A4",
+     "title": "UNL Horse Judging - Judging Reining",
+     "channel": "Kathy Anderson",
+     "status": "approved",
+     "fit": "UNL: Judging Reining"
+    }
+   ]
   },
   {
    "id": "penalties/what-are-the-two-point-penalties",
@@ -817,7 +1023,15 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "u5nq_cPR2JY",
+     "title": "11/4/23 SFRHA Youth 14-18 Loveandotherdiasters Score 0 (off pattern)",
+     "channel": "Elise Carmichael",
+     "status": "approved",
+     "fit": "example run scored 0 for off pattern"
+    }
+   ]
   },
   {
    "id": "penalties/can-a-zero-or-no-score-place-in-a-class",
@@ -851,7 +1065,43 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "xnTPBwfYh-c",
+     "title": "Reiners in Slow Motion | Superlative Equine",
+     "channel": "Superlative Equine",
+     "status": "approved",
+     "fit": "slow-motion reiners"
+    },
+    {
+     "id": "oXcUxOsBAQo",
+     "title": "Reining Horse in Super Slo-Mo",
+     "channel": "Horse Network",
+     "status": "approved",
+     "fit": "reining horse super slow-mo"
+    },
+    {
+     "id": "aIKL0_Ww7A4",
+     "title": "Reining:  How a Stop is Judged",
+     "channel": "Equestrian Life",
+     "status": "approved",
+     "fit": "explainer: how a stop is judged"
+    },
+    {
+     "id": "rU7czkz1crg",
+     "title": "HOW TO GET THE PERFECT REINING STOP WITH YOUR HORSE",
+     "channel": "Matt Mills",
+     "status": "approved",
+     "fit": "instruction: the reining stop"
+    },
+    {
+     "id": "vnoF2DDZuhw",
+     "title": "Brian Bell – How to Teach the Stop",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "instruction: how to teach the stop"
+    }
+   ]
   },
   {
    "id": "maneuvers/what-is-a-spin-in-reining",
@@ -868,7 +1118,36 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "uQagjywrliQ",
+     "title": "Reining:  How is a Spin Judged",
+     "channel": "Equestrian Life",
+     "status": "approved",
+     "fit": "explainer: how a spin is judged"
+    },
+    {
+     "id": "XmvUSs326uw",
+     "title": "The Mechanics of a Reining Spin by Luke Gingerich",
+     "channel": "Weaver Equine",
+     "status": "approved",
+     "fit": "mechanics of a reining spin"
+    },
+    {
+     "id": "yx0OSfCQI6M",
+     "title": "Ryan Rushing: Body Position for Reining Spins",
+     "channel": "Horse and Rider Magazine",
+     "status": "approved",
+     "fit": "Horse & Rider: body position for spins"
+    },
+    {
+     "id": "mXWKWrYSNyg",
+     "title": "Pivot Foot While Spinning - Tom McCutcheon",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "Tom McCutcheon: pivot foot while spinning"
+    }
+   ]
   },
   {
    "id": "maneuvers/what-is-a-rollback",
@@ -885,7 +1164,29 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "fxiAjjV2CtQ",
+     "title": "HOW TO GET THE PERFECT ROLLBACK",
+     "channel": "Matt Mills",
+     "status": "approved",
+     "fit": "instruction: the perfect rollback"
+    },
+    {
+     "id": "MZwv9zMPwFY",
+     "title": "Matt Mills Reining PERFECT A ROLLBACK IN LESS THAN 90 SECONDS",
+     "channel": "Matt Mills",
+     "status": "approved",
+     "fit": "instruction: rollback in 90 seconds"
+    },
+    {
+     "id": "rFOPeBvzGvQ",
+     "title": "Gabriel Diano - Rollbacks",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "instruction: rollbacks (Virtual Horse Help)"
+    }
+   ]
   },
   {
    "id": "maneuvers/what-are-circles-in-reining",
@@ -902,7 +1203,29 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "HZr6VrZaWWg",
+     "title": "How a Set of Circles are Judged in Reining",
+     "channel": "Equestrian Life",
+     "status": "approved",
+     "fit": "explainer: how circles are judged"
+    },
+    {
+     "id": "FLTuN5b126c",
+     "title": "Transitioning From A Large Fast To Small Slow Circle",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "large fast to small slow transition"
+    },
+    {
+     "id": "238Gl1baEm8",
+     "title": "Circling Your Horse - Tom McCutcheon",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "Tom McCutcheon: circling your horse"
+    }
+   ]
   },
   {
    "id": "maneuvers/what-is-a-flying-lead-change",
@@ -924,7 +1247,22 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "doqt_oGHE1A",
+     "title": "Martin Larcombe - Teach the Lead Change",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "instruction: teach the lead change"
+    },
+    {
+     "id": "sM9TtopL4HU",
+     "title": "Improve Your Lead Changes in 3 Days | Smooth Lateral & Forward Movement",
+     "channel": "Matt Mills",
+     "status": "approved",
+     "fit": "instruction: improve lead changes"
+    }
+   ]
   },
   {
    "id": "maneuvers/what-is-a-simple-lead-change",
@@ -968,7 +1306,29 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "TeQZvlpRhv0",
+     "title": "Reining Horse Training | Properly Setting Up the Rundown with Luca Fappani",
+     "channel": "Luca Fappani Performance Horses",
+     "status": "approved",
+     "fit": "Luca Fappani: setting up the rundown"
+    },
+    {
+     "id": "SUoKSTnp1ho",
+     "title": "Afraid of the Run Down? Here's How to Fix It 🐎💡",
+     "channel": "Matt Mills",
+     "status": "approved",
+     "fit": "instruction: the run down"
+    },
+    {
+     "id": "r6jPCSA73eU",
+     "title": "Sam Smith - Taking Off in the Rundown",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "Sam Smith: taking off in the rundown"
+    }
+   ]
   },
   {
    "id": "maneuvers/what-is-a-backup-in-reining",
@@ -1100,7 +1460,22 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "Y0GzsI_3AvI",
+     "title": "What are the pattern at a reining horse event?",
+     "channel": "Ag-Gear",
+     "status": "approved",
+     "fit": "explainer: the patterns at a reining event"
+    },
+    {
+     "id": "ifMwvarZH3Q",
+     "title": "Setting Up Your Reining Pattern",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "setting up your reining pattern"
+    }
+   ]
   },
   {
    "id": "patterns/where-are-the-reining-arena-markers",
@@ -1171,7 +1546,15 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "Y0GzsI_3AvI",
+     "title": "What are the pattern at a reining horse event?",
+     "channel": "Ag-Gear",
+     "status": "approved",
+     "fit": "explainer: the patterns at a reining event"
+    }
+   ]
   },
   {
    "id": "patterns/may-show-management-require-a-jog-in",
@@ -1215,7 +1598,29 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "G2li3tedJes",
+     "title": "HORSE SHOW PATTERN PRO: AQHA, APHA and NRHA Reining Pattern 1",
+     "channel": "Horse Show Pattern Pro",
+     "status": "approved",
+     "fit": "Horse Show Pattern Pro walkthrough, title names pattern"
+    },
+    {
+     "id": "gaBhRwVsxyQ",
+     "title": "Matt Mills - Walking Through Reining Pattern #1",
+     "channel": "Matt Mills",
+     "status": "approved",
+     "fit": "Matt Mills: walking through pattern #1"
+    },
+    {
+     "id": "-vXWSewDPx0",
+     "title": "HOW TO PREPARE FOR NRHA PATTERN #1",
+     "channel": "Matt Mills",
+     "status": "approved",
+     "fit": "Matt Mills: preparing for pattern #1"
+    }
+   ]
   },
   {
    "id": "patterns/nrha-pattern-2",
@@ -1237,7 +1642,15 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "m96gLwVkmVo",
+     "title": "HORSE SHOW PATTERN PRO: AQHA, APHA and NRHA Reining Pattern 2",
+     "channel": "Horse Show Pattern Pro",
+     "status": "approved",
+     "fit": "Horse Show Pattern Pro walkthrough, title names pattern"
+    }
+   ]
   },
   {
    "id": "patterns/nrha-pattern-3",
@@ -1259,7 +1672,15 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "TEMeoeHEGaA",
+     "title": "HORSE SHOW PATTERN PRO: AQHA, APHA and NRHA Reining Pattern 3",
+     "channel": "Horse Show Pattern Pro",
+     "status": "approved",
+     "fit": "Horse Show Pattern Pro walkthrough, title names pattern"
+    }
+   ]
   },
   {
    "id": "patterns/nrha-pattern-4",
@@ -1281,7 +1702,15 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "af3Q0lmCBM0",
+     "title": "HORSE SHOW PATTERN PRO: AQHA, APHA and NRHA Reining Pattern 4",
+     "channel": "Horse Show Pattern Pro",
+     "status": "approved",
+     "fit": "Horse Show Pattern Pro walkthrough, title names pattern"
+    }
+   ]
   },
   {
    "id": "patterns/nrha-pattern-5",
@@ -1303,7 +1732,22 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "hdaoDZWGdOk",
+     "title": "HORSE SHOW PATTERN PRO: AQHA, APHA and NRHA Reining Pattern 5",
+     "channel": "Horse Show Pattern Pro",
+     "status": "approved",
+     "fit": "Horse Show Pattern Pro walkthrough, title names pattern"
+    },
+    {
+     "id": "7gv7cQo2Wa4",
+     "title": "NRHA Pattern 5 in 90 Seconds!",
+     "channel": "Hannah Way",
+     "status": "approved",
+     "fit": "Pattern 5 in 90 seconds"
+    }
+   ]
   },
   {
    "id": "patterns/nrha-pattern-6",
@@ -1325,7 +1769,15 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "CIs-ALecios",
+     "title": "HORSE SHOW PATTERN PRO: AQHA, APHA and NRHA Reining Pattern 6",
+     "channel": "Horse Show Pattern Pro",
+     "status": "approved",
+     "fit": "Horse Show Pattern Pro walkthrough, title names pattern"
+    }
+   ]
   },
   {
    "id": "patterns/nrha-pattern-7",
@@ -1347,7 +1799,15 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "5IJmEcI7BlY",
+     "title": "HORSE SHOW PATTERN PRO: AQHA, APHA and NRHA Reining Pattern 7",
+     "channel": "Horse Show Pattern Pro",
+     "status": "approved",
+     "fit": "Horse Show Pattern Pro walkthrough, title names pattern"
+    }
+   ]
   },
   {
    "id": "patterns/nrha-pattern-8",
@@ -1369,7 +1829,22 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "JEjEMQQE37Q",
+     "title": "HORSE SHOW PATTERN PRO: AQHA, APHA and NRHA Reining Pattern 8",
+     "channel": "Horse Show Pattern Pro",
+     "status": "approved",
+     "fit": "Horse Show Pattern Pro walkthrough, title names pattern"
+    },
+    {
+     "id": "6oq9TGiIa88",
+     "title": "NRHA Reining Pattern 8 at the Low Roller Reining Classic",
+     "channel": "Hannah Way",
+     "status": "approved",
+     "fit": "Pattern 8 run at the Low Roller Reining Classic"
+    }
+   ]
   },
   {
    "id": "patterns/nrha-pattern-9",
@@ -1391,7 +1866,15 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "wshIZr1aYyM",
+     "title": "HORSE SHOW PATTERN PRO: AQHA, APHA and NRHA Reining Pattern 9",
+     "channel": "Horse Show Pattern Pro",
+     "status": "approved",
+     "fit": "Horse Show Pattern Pro walkthrough, title names pattern"
+    }
+   ]
   },
   {
    "id": "patterns/nrha-pattern-10",
@@ -1413,7 +1896,15 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "d6lmqxfJamA",
+     "title": "HORSE SHOW PATTERN PRO: AQHA, APHA and NRHA Reining Pattern 10",
+     "channel": "Horse Show Pattern Pro",
+     "status": "approved",
+     "fit": "Horse Show Pattern Pro walkthrough, title names pattern"
+    }
+   ]
   },
   {
    "id": "patterns/nrha-pattern-11",
@@ -1435,7 +1926,15 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "hzDsfSnf5hI",
+     "title": "HORSE SHOW PATTERN PRO: AQHA, APHA and NRHA Reining Pattern 11",
+     "channel": "Horse Show Pattern Pro",
+     "status": "approved",
+     "fit": "Horse Show Pattern Pro walkthrough, title names pattern"
+    }
+   ]
   },
   {
    "id": "patterns/nrha-pattern-12",
@@ -1457,7 +1956,15 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "ftSBP5Z7PRE",
+     "title": "HORSE SHOW PATTERN PRO: AQHA, APHA and NRHA Reining Pattern 12",
+     "channel": "Horse Show Pattern Pro",
+     "status": "approved",
+     "fit": "Horse Show Pattern Pro walkthrough, title names pattern"
+    }
+   ]
   },
   {
    "id": "patterns/nrha-pattern-13",
@@ -1479,7 +1986,15 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "bvdi9BixiGI",
+     "title": "HORSE SHOW PATTERN PRO: AQHA, APHA and NRHA Reining Pattern 13",
+     "channel": "Horse Show Pattern Pro",
+     "status": "approved",
+     "fit": "Horse Show Pattern Pro walkthrough, title names pattern"
+    }
+   ]
   },
   {
    "id": "patterns/nrha-pattern-14",
@@ -1501,7 +2016,15 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "YZV8EmnV-3o",
+     "title": "Cruising through NRHA Pattern 14 in the Youth. Score of 70.5 2nd Place. ",
+     "channel": "MK Hardin Class of 2027",
+     "status": "approved",
+     "fit": "pattern 14 run, youth"
+    }
+   ]
   },
   {
    "id": "patterns/nrha-pattern-15",
@@ -1523,7 +2046,15 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "_tu2a8kvKtE",
+     "title": "Magnum Motion pattern 15.",
+     "channel": "MK Hardin Class of 2027",
+     "status": "approved",
+     "fit": "pattern 15 run"
+    }
+   ]
   },
   {
    "id": "patterns/nrha-pattern-16",
@@ -1545,7 +2076,15 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "KkImuLMv2g0",
+     "title": "Leah Martin and Gonna Makeit Bigtime NRHA Pattern #16",
+     "channel": "Jimmy Smith",
+     "status": "approved",
+     "fit": "pattern 16 run"
+    }
+   ]
   },
   {
    "id": "patterns/nrha-pattern-17",
@@ -1567,7 +2106,15 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "LzV_NhwyuGY",
+     "title": "NRHA Pattern 17 riden by Sidney Hawk 1st Place w/ Tj Smokin Silverado",
+     "channel": "SidneyHawkEquine",
+     "status": "approved",
+     "fit": "pattern 17 run"
+    }
+   ]
   },
   {
    "id": "patterns/nrha-pattern-18",
@@ -1589,7 +2136,15 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "So26IdDFgQQ",
+     "title": "NRHA Pattern 18 at CORHA w/ Sidney Hawk",
+     "channel": "SidneyHawkEquine",
+     "status": "approved",
+     "fit": "pattern 18 run"
+    }
+   ]
   },
   {
    "id": "patterns/nrha-pattern-a",
@@ -1611,7 +2166,15 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "UL_lYa4mHd0",
+     "title": "NRHA Pattern A Nov. 14th, 2026",
+     "channel": "Callee Rodriguez",
+     "status": "approved",
+     "fit": "pattern A run"
+    }
+   ]
   },
   {
    "id": "patterns/nrha-pattern-b",
@@ -1650,7 +2213,29 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "PDQHJLo0KuQ",
+     "title": "Q. What Bits Are Legal For NRHA Competition?",
+     "channel": "Hayes Cofell",
+     "status": "approved",
+     "fit": "Q&A: what bits are legal for NRHA competition"
+    },
+    {
+     "id": "i3FPDaGy7Mw",
+     "title": "Comparing the Shank and Snaffle Bits - Terry Myers",
+     "channel": "Weaver Equine",
+     "status": "approved",
+     "fit": "comparing shank and snaffle bits"
+    },
+    {
+     "id": "rrY8aq_NkdQ",
+     "title": "Explanation of a Snaffle Bit with Reinsman Equestrian",
+     "channel": "Reinsman Equestrian ",
+     "status": "approved",
+     "fit": "explanation of a snaffle bit"
+    }
+   ]
   },
   {
    "id": "equipment/what-is-a-legal-hackamore-in-nrha",
@@ -1667,7 +2252,15 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "jZlOthHwzYY",
+     "title": "Why I Start Horses in a Hackamore",
+     "channel": "DUHorseman",
+     "status": "approved",
+     "fit": "starting horses in a hackamore"
+    }
+   ]
   },
   {
    "id": "equipment/what-is-a-standard-western-bit",
@@ -1684,7 +2277,22 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "uXUTan98tq0",
+     "title": "Choosing a Bit - Tom McCutcheon",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "Tom McCutcheon: choosing a bit"
+    },
+    {
+     "id": "VxoL-axblqI",
+     "title": "Discussing Western AQHA, NRHA, and NRCHA Bit Rules",
+     "channel": "Tim Anderson Ranch and Horse Training",
+     "status": "approved",
+     "fit": "discussion of AQHA, NRHA, NRCHA bit rules"
+    }
+   ]
   },
   {
    "id": "equipment/are-bit-guards-legal-in-reining",
@@ -1852,7 +2460,15 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "plyBD6Yzpcw",
+     "title": "CS Sailor Made Gina Schumacher are your 2025 NRHA L4 Non Pro Futurity Champions with a 221!",
+     "channel": "National Reining Horse Association",
+     "status": "approved",
+     "fit": "NRHA: L4 Non Pro Futurity champions"
+    }
+   ]
   },
   {
    "id": "classes/how-does-nrha-eligibility-work",
@@ -1874,7 +2490,15 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "blbYY7clcRE",
+     "title": "NRHA Rules Changes",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "NRHA Rules Changes (Virtual Horse Help)"
+    }
+   ]
   },
   {
    "id": "classes/what-is-a-non-pro-in-nrha",
@@ -1891,7 +2515,22 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "tmZb302JjtQ",
+     "title": "NRHA Non Pro Dr  Jim Morgan on making 40 finals in 40 years",
+     "channel": "Horse Of The West tv",
+     "status": "approved",
+     "fit": "NRHA Non Pro Dr. Jim Morgan: 40 finals in 40 years"
+    },
+    {
+     "id": "w8eVhSVf0mU",
+     "title": "2025 NRHA Futurity® - Non Pro Finals Honorary Draw 1 Dr. Jim Morgan",
+     "channel": "National Reining Horse Association",
+     "status": "approved",
+     "fit": "NRHA: 2025 Futurity Non Pro Finals honorary draw"
+    }
+   ]
   },
   {
    "id": "classes/what-is-a-rookie-class-in-reining",
@@ -1935,7 +2574,22 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "SxSKjuCSb7k",
+     "title": "NRHA Futurity – Kelle Smith – Prime Time Non Pro Futurity Champion",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "Prime Time Non Pro Futurity champion"
+    },
+    {
+     "id": "umdzuAOSlNM",
+     "title": "Susan Strelioff & A Modern Beginning: 2025 NRHA Non Pro Futurity Prime Time Co-Champion.",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "2025 NRHA Non Pro Futurity Prime Time"
+    }
+   ]
   },
   {
    "id": "classes/what-is-an-nrha-aged-show",
@@ -1952,7 +2606,15 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "6_rNYGGGfOY",
+     "title": "2025 6666 NRHA Derby Presented by Markel Level 4 Open Derby Champions",
+     "channel": "National Reining Horse Association",
+     "status": "approved",
+     "fit": "NRHA: 2025 Derby L4 Open champions"
+    }
+   ]
   },
   {
    "id": "classes/what-are-snaffle-bit-and-hackamore-classes",
@@ -1991,7 +2653,22 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "plyBD6Yzpcw",
+     "title": "CS Sailor Made Gina Schumacher are your 2025 NRHA L4 Non Pro Futurity Champions with a 221!",
+     "channel": "National Reining Horse Association",
+     "status": "approved",
+     "fit": "NRHA: L4 Non Pro Futurity champions"
+    },
+    {
+     "id": "5QqIIs4LxLU",
+     "title": "Horse of the West 2019 NRHA Non pro Derby",
+     "channel": "Horse Of The West tv",
+     "status": "approved",
+     "fit": "Horse of the West: 2019 NRHA Non Pro Derby"
+    }
+   ]
   },
   {
    "id": "classes/what-is-a-novice-horse-class",
@@ -2174,7 +2851,15 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "DoxTIXl0G6k",
+     "title": "2020 NRHA Futurity - Lizzy Creek & Andrea Fappani - Buy A Pro Program",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "2020 NRHA Futurity Buy A Pro Program"
+    }
+   ]
   },
   {
    "id": "membership/what-is-the-nrha-nomination-program",
@@ -2196,7 +2881,15 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "fngZEimjew8",
+     "title": "NRHA Futurity Derby Nomination Program",
+     "channel": "Brian Bendele",
+     "status": "approved",
+     "fit": "NRHA Futurity Derby Nomination Program"
+    }
+   ]
   },
   {
    "id": "membership/what-is-the-nrha-sire-and-dam-program",
@@ -2245,7 +2938,15 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "AWnoK3vNRso",
+     "title": "NRHA Futurity – Frank Costantini – Markel Futurity Sales",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "Markel Futurity Sales, Frank Costantini"
+    }
+   ]
   },
   {
    "id": "membership/what-is-the-reining-horse-foundation",
@@ -2272,7 +2973,22 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "SQsUgboFCME",
+     "title": "RHSF Crisis Fund Testimonial",
+     "channel": "NRHAreining",
+     "status": "approved",
+     "fit": "NRHA channel: RHSF Crisis Fund testimonial"
+    },
+    {
+     "id": "cKnq6Jv_GR0",
+     "title": "2018 Reining Horse Foundation Anthem",
+     "channel": "Horse Of The West tv",
+     "status": "approved",
+     "fit": "2018 Reining Horse Foundation anthem"
+    }
+   ]
   },
   {
    "id": "membership/what-is-reinersuite",
@@ -2316,7 +3032,22 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "6JQ7oOYSIjI",
+     "title": "NRHA Futurity event celebrates 60 years",
+     "channel": "KOCO 5 News",
+     "status": "approved",
+     "fit": "news feature: NRHA Futurity celebrates 60 years"
+    },
+    {
+     "id": "KeVs91POk1A",
+     "title": "2017 NRHA History for FUTURITY",
+     "channel": "Horse Of The West tv",
+     "status": "approved",
+     "fit": "'2017 NRHA History for Futurity'"
+    }
+   ]
   },
   {
    "id": "events/how-has-the-nrha-futurity-purse-grown",
@@ -2338,7 +3069,22 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "9kPlz9R1uCA",
+     "title": "2025 NRHA Futurity® - Road to the Open Finals",
+     "channel": "National Reining Horse Association",
+     "status": "approved",
+     "fit": "NRHA feature: 2025 Futurity Road to the Open Finals"
+    },
+    {
+     "id": "qXl9yiGlvJY",
+     "title": "Horse of the West Season 1 Episode 1  NRHA Open Futurity Finals",
+     "channel": "Horse Of The West tv",
+     "status": "approved",
+     "fit": "Horse of the West: NRHA Open Futurity Finals"
+    }
+   ]
   },
   {
    "id": "events/when-did-the-nrha-derby-start",
@@ -2355,7 +3101,22 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "6_rNYGGGfOY",
+     "title": "2025 6666 NRHA Derby Presented by Markel Level 4 Open Derby Champions",
+     "channel": "National Reining Horse Association",
+     "status": "approved",
+     "fit": "NRHA: 2025 Derby L4 Open champions"
+    },
+    {
+     "id": "_OWB23KMl3M",
+     "title": "HORSE OF THE WEST - 2025 NRHA DERBY",
+     "channel": "Horse Of The West tv",
+     "status": "approved",
+     "fit": "Horse of the West: 2025 NRHA Derby"
+    }
+   ]
   },
   {
    "id": "events/who-has-won-the-futurity-derby-and-nrbc",
@@ -2372,7 +3133,36 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "upqKKXrXGSY",
+     "title": "NRBC 2018 – Open Classic Finals Highlights",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "NRBC 2018 Open Classic finals highlights"
+    },
+    {
+     "id": "C2bJia1hHnw",
+     "title": "Triple Crown Champion - Not Ruf At All",
+     "channel": "One Stop Media",
+     "status": "approved",
+     "fit": "Triple Crown Champion: Not Ruf At All"
+    },
+    {
+     "id": "s9vBbV3XcQQ",
+     "title": "Spooks Gotta Whiz & Shawn Flarida - 2012 NRBC Open Champion - Score 236",
+     "channel": "crpublishing",
+     "status": "approved",
+     "fit": "Spooks Gotta Whiz & Shawn Flarida 2012 NRBC Open Champion"
+    },
+    {
+     "id": "mpw51Q3aCAQ",
+     "title": "A Vintage Smoke Wins 2021 NRBC Open Co-Championship",
+     "channel": "Quarter Horse News",
+     "status": "approved",
+     "fit": "A Vintage Smoke 2021 NRBC co-championship"
+    }
+   ]
   },
   {
    "id": "events/who-were-the-first-women-and-first-international-winners",
@@ -2389,7 +3179,29 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "Nz2_RWqSjDY",
+     "title": "2024 NRHA L4 Open Futurity Champion - The Firemen & Kaci O’Rourke score 229",
+     "channel": "Pond Hill Performance Horses",
+     "status": "approved",
+     "fit": "2024 NRHA L4 Open Futurity champion, Kaci O'Rourke"
+    },
+    {
+     "id": "j4B8Y7GlqeQ",
+     "title": "Kaci O'Rourke & The Firemen: Scored a 229 1st woman in history to WIN the NRHA OPEN FUTURITY",
+     "channel": "𝐂𝐨𝐮𝐭𝐮𝐫𝐞 𝐂𝐚𝐛𝐚𝐥𝐥𝐨",
+     "status": "approved",
+     "fit": "Kaci O'Rourke & The Firemen, first woman to win (per title)"
+    },
+    {
+     "id": "P76odJ5ketE",
+     "title": "2025 NRHA Futurity, Andrea Fappani made history as the first open rider to reach $10 million LTE.",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "2025 Futurity Fappani made history (title)"
+    }
+   ]
   },
   {
    "id": "events/what-are-the-nrha-european-futurity-and-derby",
@@ -2406,7 +3218,22 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "jbGDSMr7DbQ",
+     "title": "2011 NRHA European Futurity - Alfredo Ciabattoni-Versary Olena - NRHA Open",
+     "channel": "BONAGA COMMUNICATION",
+     "status": "approved",
+     "fit": "2011 NRHA European Futurity Open"
+    },
+    {
+     "id": "LY824VkoWBc",
+     "title": "NRHA European Derby 2013 - 14 settembre 2013",
+     "channel": "NRHA European Derby 2013",
+     "status": "approved",
+     "fit": "NRHA European Derby 2013"
+    }
+   ]
   },
   {
    "id": "events/who-won-reining-medals-at-the-world-equestrian-games",
@@ -2423,7 +3250,36 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "lGHnW89vhdU",
+     "title": "Gold medal for Team USA in Reining in #Tryon2018 | Day 1 | FEI World Equestrian Games",
+     "channel": "FEI",
+     "status": "approved",
+     "fit": "FEI: Team USA gold Tryon 2018"
+    },
+    {
+     "id": "bLgL3MyZVi8",
+     "title": "1st Non-American Rider wins Reining Gold | Day 4 | FEI World Equestrian Games 2018",
+     "channel": "FEI",
+     "status": "approved",
+     "fit": "FEI: 1st non-American rider wins reining gold"
+    },
+    {
+     "id": "ApDFTalBsg4",
+     "title": "USA wins Reining in Equestrian Games - Universal Sports",
+     "channel": "Universal Sports Network",
+     "status": "approved",
+     "fit": "Universal Sports: USA wins reining"
+    },
+    {
+     "id": "rHRhPOxY4SU",
+     "title": "Duane Latimer Gold Medalist at Aachen FEI World Equestiran Games.",
+     "channel": "Premier Choice Equine",
+     "status": "approved",
+     "fit": "Duane Latimer gold medalist, WEG Aachen"
+    }
+   ]
   },
   {
    "id": "events/when-was-the-nrha-hall-of-fame-founded",
@@ -2445,7 +3301,29 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "3RHdpWdt6Ao",
+     "title": "Shawn Flarida 2011 NRHA Hall of Fame Induction speech",
+     "channel": "Sandbur Productions",
+     "status": "approved",
+     "fit": "Shawn Flarida 2011 NRHA HOF induction speech"
+    },
+    {
+     "id": "kCW1IuVZ3h8",
+     "title": "2011 NRHA Hall of Fame induction Wimpys Little Step",
+     "channel": "Sandbur Productions",
+     "status": "approved",
+     "fit": "2011 NRHA HOF induction: Wimpys Little Step"
+    },
+    {
+     "id": "VW_mVPJLzg8",
+     "title": "2019 NRHA Hall Of Fame Inductee Snip O Gun",
+     "channel": "Horse Of The West tv",
+     "status": "approved",
+     "fit": "2019 NRHA HOF inductee Snip O Gun"
+    }
+   ]
   },
   {
    "id": "records/who-was-the-first-million-dollar-rider",
@@ -2467,7 +3345,29 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "KOG2cgLT_Xk",
+     "title": "2018 NRHA Futurity JIm Morgan Million Dollar Rider",
+     "channel": "Horse Of The West tv",
+     "status": "approved",
+     "fit": "Horse of the West: Jim Morgan Million Dollar Rider"
+    },
+    {
+     "id": "DkgsvIOif8c",
+     "title": "2018 NRHA Million dollar rider Franco Bertolani",
+     "channel": "Horse Of The West tv",
+     "status": "approved",
+     "fit": "Horse of the West: Franco Bertolani Million Dollar Rider"
+    },
+    {
+     "id": "CbkQz_3PHR4",
+     "title": "NRHA's 2025 $1 Million Dollar Rider, Peter DeFreitas.",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "NRHA 2025 $1 Million Dollar Rider, Peter DeFreitas"
+    }
+   ]
   },
   {
    "id": "records/who-is-nrhas-leading-rider",
@@ -2489,7 +3389,36 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "c71lN1hGdVQ",
+     "title": "Andrea Fappani - Uncut & Real Raw Podcast, Ep #31",
+     "channel": "Uncut & Real Raw With Clinton Anderson Podcast",
+     "status": "approved",
+     "fit": "Andrea Fappani podcast interview (4h44)"
+    },
+    {
+     "id": "EBO0PvZZTcY",
+     "title": "Reining 101 - Andrea Fappani",
+     "channel": "Equestrian Life",
+     "status": "approved",
+     "fit": "Reining 101 with Andrea Fappani"
+    },
+    {
+     "id": "V-yozJZuz_s",
+     "title": "The Rundown: Shawn Flarida | The Legendary 8 Million Dollar Rider",
+     "channel": "Suzanne Myers Performance Horses",
+     "status": "approved",
+     "fit": "Rundown: Shawn Flarida, the 8 Million Dollar Rider"
+    },
+    {
+     "id": "HVt9jwiaG-w",
+     "title": "6 Million Dollar Rider - Casey Deary",
+     "channel": "American Western Network ",
+     "status": "approved",
+     "fit": "6 Million Dollar Rider Casey Deary"
+    }
+   ]
   },
   {
    "id": "records/who-was-the-first-million-dollar-sire",
@@ -2533,7 +3462,57 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "6YWmG-FBVBg",
+     "title": "Topsail Whiz becomes the first NRHA 12 Million dollar sire",
+     "channel": "Horse Of The West tv",
+     "status": "approved",
+     "fit": "Topsail Whiz first NRHA $12M sire"
+    },
+    {
+     "id": "BtKF4TOopO4",
+     "title": "Tribute to Topsail Whiz by Bob Loomis",
+     "channel": "Sandbur Productions",
+     "status": "approved",
+     "fit": "Tribute to Topsail Whiz by Bob Loomis"
+    },
+    {
+     "id": "SYESiJaG9lA",
+     "title": "Spooks Gotta Whiz",
+     "channel": "Quarter Horse News",
+     "status": "approved",
+     "fit": "QHN: Spooks Gotta Whiz profile"
+    },
+    {
+     "id": "oyVmrbCEJ6I",
+     "title": "\"GUNNATRASHYA\" El mejor caballo de la Historia ya superando su Padre GUNNER Todo lo que debes saber",
+     "channel": "Cesar Gonzalez Horses And More",
+     "status": "approved",
+     "fit": "Gunnatrashya profile"
+    },
+    {
+     "id": "rXexTfa_I8I",
+     "title": "Gunnatrashya and Shawn Flarida.mp4",
+     "channel": "Quarter Horse News",
+     "status": "approved",
+     "fit": "QHN: Gunnatrashya and Shawn Flarida"
+    },
+    {
+     "id": "JAwUm-bSDK8",
+     "title": "COLONELS SMOKING GUN - A lenda IMORTAL da modalidade de rédeas!",
+     "channel": "Coração Equestre",
+     "status": "approved",
+     "fit": "Colonels Smoking Gun (Gunner) tribute"
+    },
+    {
+     "id": "sp487hTeUDk",
+     "title": "Magnum Chic Dream, NRHA 2 MIllion Dollar Sire",
+     "channel": "Infinite1023",
+     "status": "approved",
+     "fit": "Magnum Chic Dream NRHA million dollar sire"
+    }
+   ]
   },
   {
    "id": "records/who-was-the-first-million-dollar-dam",
@@ -2555,7 +3534,15 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "dR2lGhTTBX8",
+     "title": "DAM SPOTLIGHT: WIMPYS LITTLE CHIC",
+     "channel": "Horse Radio Network",
+     "status": "approved",
+     "fit": "Dam Spotlight: Wimpys Little Chic"
+    }
+   ]
   },
   {
    "id": "records/who-was-the-first-million-dollar-owner",
@@ -2594,7 +3581,36 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "41vdpVMLQC0",
+     "title": "Down Right Amazing Horse Breaks Record for Earning $1 Million at the Reining (NRHA)",
+     "channel": "Celebrities' Farm",
+     "status": "approved",
+     "fit": "Down Right Amazing record $1M"
+    },
+    {
+     "id": "J7GIzBdcGU4",
+     "title": "2023 Run For A Million - Casey Deary & Down Right Amazing",
+     "channel": "Deary Performance Horses",
+     "status": "approved",
+     "fit": "2023 Run For A Million: Casey Deary & Down Right Amazing"
+    },
+    {
+     "id": "Y2EeT7rSlcE",
+     "title": "CASEY DEARY DOWN RIGHT AMAZING TAPH REINING CHAMPION 231.5",
+     "channel": "Performance Horse Central",
+     "status": "approved",
+     "fit": "Casey Deary Down Right Amazing champion run"
+    },
+    {
+     "id": "LJxE9LmoZF0",
+     "title": "2007 NRHA Futurity Championship Run ( Wimpys Little Chic)",
+     "channel": "LadyVproductions1",
+     "status": "approved",
+     "fit": "Wimpys Little Chic 2007 Futurity run (earlier milestone horse)"
+    }
+   ]
   },
   {
    "id": "records/how-did-the-million-dollar-earners-program-begin",
@@ -2638,7 +3654,43 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "V-yozJZuz_s",
+     "title": "The Rundown: Shawn Flarida | The Legendary 8 Million Dollar Rider",
+     "channel": "Suzanne Myers Performance Horses",
+     "status": "approved",
+     "fit": "The Rundown: Shawn Flarida"
+    },
+    {
+     "id": "OvCFqhYADPg",
+     "title": "Family, Legacy & Reining Through the Years with Shawn & Sam Flarida | Episode 128",
+     "channel": "Tom McCutcheon's THE SHOW",
+     "status": "approved",
+     "fit": "interview with Shawn & Sam Flarida (podcast)"
+    },
+    {
+     "id": "iOuj1CW2OxA",
+     "title": "CO Ep 33  The Show  -Shawn Flarida #2 all time rider  Lessons Learned TRFM & Spooks Gotta Whiz  2024",
+     "channel": "Cowboy Office ",
+     "status": "approved",
+     "fit": "interview"
+    },
+    {
+     "id": "3RHdpWdt6Ao",
+     "title": "Shawn Flarida 2011 NRHA Hall of Fame Induction speech",
+     "channel": "Sandbur Productions",
+     "status": "approved",
+     "fit": "2011 Hall of Fame induction speech"
+    },
+    {
+     "id": "f_YBUPMEr70",
+     "title": "🇺🇲 Celebrating a Reining Icon: Shawn Flarida 🇺🇲",
+     "channel": "Monta americana reining",
+     "status": "approved",
+     "fit": "short tribute 'Celebrating a Reining Icon'"
+    }
+   ]
   },
   {
    "id": "riders/tell-me-about-andrea-fappani",
@@ -2665,7 +3717,50 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "c71lN1hGdVQ",
+     "title": "Andrea Fappani - Uncut & Real Raw Podcast, Ep #31",
+     "channel": "Uncut & Real Raw With Clinton Anderson Podcast",
+     "status": "approved",
+     "fit": "podcast interview (4h44)"
+    },
+    {
+     "id": "ItmnWd_7sPY",
+     "title": "Andrea Fappani - Reining Legend",
+     "channel": "The power of Reining",
+     "status": "approved",
+     "fit": "feature 'Reining Legend'"
+    },
+    {
+     "id": "EBO0PvZZTcY",
+     "title": "Reining 101 - Andrea Fappani",
+     "channel": "Equestrian Life",
+     "status": "approved",
+     "fit": "Reining 101 with Andrea Fappani"
+    },
+    {
+     "id": "iH9LHwzaN-A",
+     "title": "2023 Cactus Classic: Casey Deary and Andrea Fappani Interview",
+     "channel": "The Run For A Million Official",
+     "status": "approved",
+     "fit": "2023 Cactus Classic interview with Casey Deary"
+    },
+    {
+     "id": "CnRB6WMdGB0",
+     "title": "The Run For A Million: Andrea Fappani's Bridleless Freestyle Run With Custom Spook",
+     "channel": "Quarter Horse News",
+     "status": "approved",
+     "fit": "Run For A Million bridleless freestyle run"
+    },
+    {
+     "id": "P76odJ5ketE",
+     "title": "2025 NRHA Futurity, Andrea Fappani made history as the first open rider to reach $10 million LTE.",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "2025 Futurity: made history (per title)"
+    }
+   ]
   },
   {
    "id": "riders/tell-me-about-tim-mcquay",
@@ -2692,7 +3787,36 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "cEuubrrN0iU",
+     "title": "Tim McQuay and Tom McCutcheon Interview",
+     "channel": "Bernie Traurig",
+     "status": "approved",
+     "fit": "interview (also McCutcheon)"
+    },
+    {
+     "id": "wvrbB9L3jAc",
+     "title": "Tim McQuay Interview",
+     "channel": "SmartPak",
+     "status": "approved",
+     "fit": "SmartPak interview"
+    },
+    {
+     "id": "V9VHOA3gMBE",
+     "title": "The Ride with Cord McCoy: A visit with Reiner Tim McQuay at McQuay Stables",
+     "channel": "CowHorseProductions",
+     "status": "approved",
+     "fit": "feature visit to McQuay Stables"
+    },
+    {
+     "id": "zEQSmm6ViXQ",
+     "title": "The Legends Edition–Bob Loomis & Tim McQuay (EP 117)",
+     "channel": "Tom McCutcheon's THE SHOW",
+     "status": "approved",
+     "fit": "Legends Edition with Bob Loomis (podcast)"
+    }
+   ]
   },
   {
    "id": "riders/tell-me-about-mandy-mccutcheon",
@@ -2719,7 +3843,36 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "mm-QbPEmM1Y",
+     "title": "2011 NRHA HOF induction Mandy McCutcheon",
+     "channel": "Sandbur Productions",
+     "status": "approved",
+     "fit": "2011 HOF induction"
+    },
+    {
+     "id": "Xrc4HNLfG4o",
+     "title": "Horse of the West 2018 NRHA NON PRO DERBY Mandy McCutcheon interview",
+     "channel": "Horse Of The West tv",
+     "status": "approved",
+     "fit": "Horse of the West interview"
+    },
+    {
+     "id": "Q9WuwaRsPL0",
+     "title": "Champion Talks with Mandy McCutcheon: 2021 NRBC",
+     "channel": "Quarter Horse News",
+     "status": "approved",
+     "fit": "Champion Talks 2021 NRBC (QHN)"
+    },
+    {
+     "id": "gyePIMjo7po",
+     "title": "Mandy McCutcheon on the Legacy Sale & the New Designer Sale, Plus Some Other Shenanigans | EP 138",
+     "channel": "Tom McCutcheon's THE SHOW",
+     "status": "approved",
+     "fit": "podcast: Legacy Sale and Designer Sale"
+    }
+   ]
   },
   {
    "id": "riders/tell-me-about-tom-mccutcheon",
@@ -2746,7 +3899,29 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "cEuubrrN0iU",
+     "title": "Tim McQuay and Tom McCutcheon Interview",
+     "channel": "Bernie Traurig",
+     "status": "approved",
+     "fit": "interview (also McQuay)"
+    },
+    {
+     "id": "fBVQshKbCLI",
+     "title": "EP 34 TOM MCCUTCHEON",
+     "channel": "Tom McCutcheon's THE SHOW",
+     "status": "approved",
+     "fit": "interview"
+    },
+    {
+     "id": "238Gl1baEm8",
+     "title": "Circling Your Horse - Tom McCutcheon",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "Tom McCutcheon: circling your horse (Virtual Horse Help)"
+    }
+   ]
   },
   {
    "id": "riders/tell-me-about-cade-mccutcheon",
@@ -2768,7 +3943,36 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "bt5bqWGqCqM",
+     "title": "Horse of the West 2018 NRHA NON PRO DERBY Cade McCutcheon Interview",
+     "channel": "Horse Of The West tv",
+     "status": "approved",
+     "fit": "Horse of the West 2018 Non Pro Derby interview"
+    },
+    {
+     "id": "pFcoGbwap58",
+     "title": "Cade McCutcheon Returns for Non-Stop Laughs & Colt Starting Tales (EP 85)",
+     "channel": "Tom McCutcheon's THE SHOW",
+     "status": "approved",
+     "fit": "podcast: Cade returns on colt starting and laughs"
+    },
+    {
+     "id": "PwBfHKn0FZM",
+     "title": "NRHA Futurity – Cade McCutcheon – Youth Non Pro Futurity Champion",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "Futurity Youth Non Pro champion"
+    },
+    {
+     "id": "ojY6LqpJlew",
+     "title": "Cade McCutcheon & Super Marioo - 2019 L4, L3, L2 NRHA Open Futurity Champions",
+     "channel": "Charley Simpson",
+     "status": "approved",
+     "fit": "2019 Open Futurity champion run"
+    }
+   ]
   },
   {
    "id": "riders/tell-me-about-casey-deary",
@@ -2790,7 +3994,50 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "DAmu6x-kp7A",
+     "title": "Training & Showing Million Dollar Horses–Casey Deary (EP 115)",
+     "channel": "Tom McCutcheon's THE SHOW",
+     "status": "approved",
+     "fit": "podcast: Training & Showing Million Dollar Horses"
+    },
+    {
+     "id": "2tTGK_b0gtM",
+     "title": "Casey Deary: Unwavering Faith",
+     "channel": "Official AQHA",
+     "status": "approved",
+     "fit": "AQHA: Unwavering Faith (1h44)"
+    },
+    {
+     "id": "CEgcgfLn-vY",
+     "title": "2018 NRHA Futurity Raw Interviews CASEY DEARY",
+     "channel": "Horse Of The West tv",
+     "status": "approved",
+     "fit": "2018 Futurity raw interview"
+    },
+    {
+     "id": "1uT91AihJFU",
+     "title": "2018 NRHA Derby Open Casey Deary Interview",
+     "channel": "Horse Of The West tv",
+     "status": "approved",
+     "fit": "2018 Derby interview"
+    },
+    {
+     "id": "vy28wuGSxoE",
+     "title": "EP 72: Riding With Purpose: Faith, Family, and the Career of Casey Deary",
+     "channel": "Grit Branded Productions",
+     "status": "approved",
+     "fit": "podcast EP 72: Riding With Purpose"
+    },
+    {
+     "id": "HVt9jwiaG-w",
+     "title": "6 Million Dollar Rider - Casey Deary",
+     "channel": "American Western Network ",
+     "status": "approved",
+     "fit": "6 Million Dollar Rider feature"
+    }
+   ]
   },
   {
    "id": "riders/tell-me-about-craig-schmersal",
@@ -2812,7 +4059,43 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "-bMzKXjhzO8",
+     "title": "Episode 105: “The Man of the 220’s” – Craig Schmersal",
+     "channel": "Tom McCutcheon's THE SHOW",
+     "status": "approved",
+     "fit": "podcast: The Man of the 220s"
+    },
+    {
+     "id": "KG-_JIa56oM",
+     "title": "2018 NRHA Futurity Raw Interviews CRAIG SCHMERSAL",
+     "channel": "Horse Of The West tv",
+     "status": "approved",
+     "fit": "2018 Futurity raw interview"
+    },
+    {
+     "id": "jfYoRqVtdBA",
+     "title": "Horse of the West   Craig Schmersal interview  mp4",
+     "channel": "Horse Of The West tv",
+     "status": "approved",
+     "fit": "Horse of the West interview"
+    },
+    {
+     "id": "pG9VEoe2QHM",
+     "title": "2018 NRHA Derby Open Craig Schmersal Interview",
+     "channel": "Horse Of The West tv",
+     "status": "approved",
+     "fit": "2018 Derby interview"
+    },
+    {
+     "id": "gzQ-4T6yxvs",
+     "title": "2017 NRHA Futurity Drama in OKC: Craig Schmersal wins after 22 finals appearances.",
+     "channel": "Horse Of The West tv",
+     "status": "approved",
+     "fit": "2017 Futurity win after 22 finals"
+    }
+   ]
   },
   {
    "id": "riders/tell-me-about-jason-vanlandingham",
@@ -2834,7 +4117,29 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "MboINZPGFO0",
+     "title": "Champion Talks with Jason Vanlandingham: 2020 NRHA Derby Level 4 Open Championship",
+     "channel": "Quarter Horse News",
+     "status": "approved",
+     "fit": "Champion Talks: 2020 Derby Level 4 Open (QHN)"
+    },
+    {
+     "id": "q4sdEC_5bvk",
+     "title": "Not Ruf At All and Jason Vanlandingham – 2016 NRBC Level 4 Open Champions",
+     "channel": "Quarter Horse News",
+     "status": "approved",
+     "fit": "2016 NRBC Level 4 Open champions (QHN)"
+    },
+    {
+     "id": "C2bJia1hHnw",
+     "title": "Triple Crown Champion - Not Ruf At All",
+     "channel": "One Stop Media",
+     "status": "approved",
+     "fit": "Triple Crown Champion: Not Ruf At All"
+    }
+   ]
   },
   {
    "id": "riders/tell-me-about-jordan-larson",
@@ -2856,7 +4161,36 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "Vyg6_nDYnA0",
+     "title": "EP 22 THE SHOW _ JORDAN LARSON",
+     "channel": "Tom McCutcheon's THE SHOW",
+     "status": "approved",
+     "fit": "podcast: The Show with Jordan Larson"
+    },
+    {
+     "id": "CrjYnoOGroE",
+     "title": "Jordan Larson Is an Equi-Stat Elite $1 Million Reiner (Video Interview by Luga QH - ITALY)",
+     "channel": "Maurizio Di Simone",
+     "status": "approved",
+     "fit": "video interview: Equi-Stat Elite $1 Million Reiner"
+    },
+    {
+     "id": "bFrrpAPZ2f4",
+     "title": "Jordan Larson talks about the upcoming Futurity Finals",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "talks about the Futurity finals"
+    },
+    {
+     "id": "FryOPOd87ok",
+     "title": "2018 NRHA Derby Open Jordan Larson Interview",
+     "channel": "Horse Of The West tv",
+     "status": "approved",
+     "fit": "2018 Derby interview"
+    }
+   ]
   },
   {
    "id": "riders/tell-me-about-duane-latimer",
@@ -2883,7 +4217,36 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "YghkGKcCkas",
+     "title": "(60) Duane Latimer",
+     "channel": "Tom McCutcheon's THE SHOW",
+     "status": "approved",
+     "fit": "interview"
+    },
+    {
+     "id": "E8ajecI863E",
+     "title": "EPISODE 2 _ THE SHOW _ DUANE LATIMER",
+     "channel": "Tom McCutcheon's THE SHOW",
+     "status": "approved",
+     "fit": "interview"
+    },
+    {
+     "id": "rHRhPOxY4SU",
+     "title": "Duane Latimer Gold Medalist at Aachen FEI World Equestiran Games.",
+     "channel": "Premier Choice Equine",
+     "status": "approved",
+     "fit": "WEG gold medalist clip"
+    },
+    {
+     "id": "cByTAlqJ8fk",
+     "title": "Horse of the West-Duane Latimer wins 2018   NRBC Open Classic",
+     "channel": "Horse Of The West tv",
+     "status": "approved",
+     "fit": "Horse of the West: wins 2018 NRBC Open Classic"
+    }
+   ]
   },
   {
    "id": "riders/tell-me-about-dan-huss",
@@ -2900,7 +4263,43 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "A5LIDLKwmno",
+     "title": "Dan Huss and Ms Dreamy at the AQHA World Show",
+     "channel": "Quarter Horse News",
+     "status": "approved",
+     "fit": "bridleless run (QHN)"
+    },
+    {
+     "id": "FeRiFqoGLG8",
+     "title": "NO BRIDLE and they did WHAT!!??",
+     "channel": "Official AQHA",
+     "status": "approved",
+     "fit": "bridleless run (AQHA)"
+    },
+    {
+     "id": "SRW49eNw0vs",
+     "title": "Dan Huss – 2018 NRHA Horseman of the Year",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "2018 NRHA Horseman of the Year"
+    },
+    {
+     "id": "LUDbNWH-Nfk",
+     "title": "Dan Huss Bio.mpg",
+     "channel": "Infinite1023",
+     "status": "approved",
+     "fit": "bio"
+    },
+    {
+     "id": "mswhpLuempw",
+     "title": "Rider and fellow reiners react  to broken bridle performance at AQHA Sr Reining by Horse of the West",
+     "channel": "Horse Of The West tv",
+     "status": "approved",
+     "fit": "Horse of the West: reactions to broken bridle performance"
+    }
+   ]
   },
   {
    "id": "riders/tell-me-about-bob-loomis",
@@ -2917,7 +4316,36 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "7IDibggmpwE",
+     "title": "In the Winners Circle: Bob Loomis",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "VHH: In the Winners Circle, Bob Loomis"
+    },
+    {
+     "id": "YxSe6nSKc34",
+     "title": "2025 NRHA Futurity® - Open Finals Honorary Draw 1 - Bob Loomis",
+     "channel": "National Reining Horse Association",
+     "status": "approved",
+     "fit": "NRHA: 2025 Futurity honorary draw, Bob Loomis"
+    },
+    {
+     "id": "aNoqifqDTRk",
+     "title": "Bob Loomis on Defining Moments",
+     "channel": "My EQUES World",
+     "status": "approved",
+     "fit": "Bob Loomis on Defining Moments"
+    },
+    {
+     "id": "zEQSmm6ViXQ",
+     "title": "The Legends Edition–Bob Loomis & Tim McQuay (EP 117)",
+     "channel": "Tom McCutcheon's THE SHOW",
+     "status": "approved",
+     "fit": "Legends Edition: Bob Loomis & Tim McQuay (podcast)"
+    }
+   ]
   },
   {
    "id": "riders/tell-me-about-bill-horn",
@@ -2944,7 +4372,29 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "FcNq3X__mdA",
+     "title": "Bill Horn Shoot Out Highlights",
+     "channel": "Rex Wager",
+     "status": "approved",
+     "fit": "Shoot Out highlights (Rex Wager channel)"
+    },
+    {
+     "id": "Gk_Hbk8ZYc8",
+     "title": "A Memorial Tribute to Bill Horn",
+     "channel": "FlexMediaLLC",
+     "status": "approved",
+     "fit": "memorial tribute (identity by name only)"
+    },
+    {
+     "id": "bInWMPqI3ig",
+     "title": "Buckshot Whiz and Bill Horn at 2007 NRHA Futurity",
+     "channel": "John O'Hara",
+     "status": "approved",
+     "fit": "Buckshot Whiz and Bill Horn, 2007 NRHA Futurity (name only)"
+    }
+   ]
   },
   {
    "id": "horses/tell-me-about-topsail-whiz",
@@ -2971,7 +4421,36 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "6YWmG-FBVBg",
+     "title": "Topsail Whiz becomes the first NRHA 12 Million dollar sire",
+     "channel": "Horse Of The West tv",
+     "status": "approved",
+     "fit": "first NRHA $12M sire news"
+    },
+    {
+     "id": "BtKF4TOopO4",
+     "title": "Tribute to Topsail Whiz by Bob Loomis",
+     "channel": "Sandbur Productions",
+     "status": "approved",
+     "fit": "tribute by Bob Loomis"
+    },
+    {
+     "id": "BqPmDiEEfCE",
+     "title": "Topsail Whiz",
+     "channel": "Official AQHA",
+     "status": "approved",
+     "fit": "AQHA feature"
+    },
+    {
+     "id": "tS1JSUUsRu4",
+     "title": "\"TOPSAIL WHIZ\" Todo lo que tiene que saber, Historia, trayectoria y sus Mejores Hijos, una  Leyenda.",
+     "channel": "Cesar Gonzalez Horses And More",
+     "status": "approved",
+     "fit": "Topsail Whiz: history and trajectory"
+    }
+   ]
   },
   {
    "id": "horses/tell-me-about-gunnatrashya",
@@ -2993,7 +4472,29 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "oyVmrbCEJ6I",
+     "title": "\"GUNNATRASHYA\" El mejor caballo de la Historia ya superando su Padre GUNNER Todo lo que debes saber",
+     "channel": "Cesar Gonzalez Horses And More",
+     "status": "approved",
+     "fit": "Gunnatrashya profile"
+    },
+    {
+     "id": "rXexTfa_I8I",
+     "title": "Gunnatrashya and Shawn Flarida.mp4",
+     "channel": "Quarter Horse News",
+     "status": "approved",
+     "fit": "QHN: Gunnatrashya and Shawn Flarida"
+    },
+    {
+     "id": "nXbhTc1ejwQ",
+     "title": "2009 NRHA Futurity Finals - Shawn Flarida & Gunnatrashya - photo montage of spins",
+     "channel": "c mqn",
+     "status": "approved",
+     "fit": "2009 Futurity finals photo montage"
+    }
+   ]
   },
   {
    "id": "horses/tell-me-about-gunner",
@@ -3020,7 +4521,22 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "JAwUm-bSDK8",
+     "title": "COLONELS SMOKING GUN - A lenda IMORTAL da modalidade de rédeas!",
+     "channel": "Coração Equestre",
+     "status": "approved",
+     "fit": "Colonels Smoking Gun (Gunner) tribute"
+    },
+    {
+     "id": "2nqFMyAaGKE",
+     "title": "GUNNER Colonels Smoking Gun | GalopAldo",
+     "channel": "GalopAldo",
+     "status": "approved",
+     "fit": "GUNNER Colonels Smoking Gun feature"
+    }
+   ]
   },
   {
    "id": "horses/tell-me-about-spooks-gotta-whiz",
@@ -3047,7 +4563,36 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "SYESiJaG9lA",
+     "title": "Spooks Gotta Whiz",
+     "channel": "Quarter Horse News",
+     "status": "approved",
+     "fit": "QHN profile"
+    },
+    {
+     "id": "g5fuW2-D4AM",
+     "title": "Spooks Gotta Whiz, Horse Stars Hall of Fame Inductee",
+     "channel": "EQUUS Foundation",
+     "status": "approved",
+     "fit": "EQUUS Foundation Horse Stars Hall of Fame"
+    },
+    {
+     "id": "s9vBbV3XcQQ",
+     "title": "Spooks Gotta Whiz & Shawn Flarida - 2012 NRBC Open Champion - Score 236",
+     "channel": "crpublishing",
+     "status": "approved",
+     "fit": "2012 NRBC Open champion run"
+    },
+    {
+     "id": "frZ-hMF-InM",
+     "title": "Spooks Gotta Whiz and Jordan Larson",
+     "channel": "Quarter Horse News",
+     "status": "approved",
+     "fit": "with Jordan Larson (QHN)"
+    }
+   ]
   },
   {
    "id": "horses/tell-me-about-wimpys-little-chic",
@@ -3074,7 +4619,36 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "AYCmape68qQ",
+     "title": "shawn flarida wimpys little chic nrbc champions",
+     "channel": "michele flarida",
+     "status": "approved",
+     "fit": "NRBC champions run"
+    },
+    {
+     "id": "LJxE9LmoZF0",
+     "title": "2007 NRHA Futurity Championship Run ( Wimpys Little Chic)",
+     "channel": "LadyVproductions1",
+     "status": "approved",
+     "fit": "2007 Futurity championship run"
+    },
+    {
+     "id": "dR2lGhTTBX8",
+     "title": "DAM SPOTLIGHT: WIMPYS LITTLE CHIC",
+     "channel": "Horse Radio Network",
+     "status": "approved",
+     "fit": "Dam Spotlight: Wimpys Little Chic"
+    },
+    {
+     "id": "zmixXOMcVn8",
+     "title": "wimpys little chic shawn flarida nrha derby champions",
+     "channel": "michele flarida",
+     "status": "approved",
+     "fit": "Derby champions run"
+    }
+   ]
   },
   {
    "id": "horses/tell-me-about-wimpys-little-step",
@@ -3101,7 +4675,29 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "DIzT59LrPkk",
+     "title": "Wimpys Little Step - 2002 NRHA Futurity Open Champion",
+     "channel": "MissWimpyna",
+     "status": "approved",
+     "fit": "2002 NRHA Futurity Open champion"
+    },
+    {
+     "id": "kCW1IuVZ3h8",
+     "title": "2011 NRHA Hall of Fame induction Wimpys Little Step",
+     "channel": "Sandbur Productions",
+     "status": "approved",
+     "fit": "2011 HOF induction"
+    },
+    {
+     "id": "R-1V6zDzuhs",
+     "title": "Shawn Flarida and Wimpys Little Step",
+     "channel": "Infinite1023",
+     "status": "approved",
+     "fit": "Shawn Flarida and Wimpys Little Step"
+    }
+   ]
   },
   {
    "id": "horses/tell-me-about-magnum-chic-dream",
@@ -3123,7 +4719,22 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "sp487hTeUDk",
+     "title": "Magnum Chic Dream, NRHA 2 MIllion Dollar Sire",
+     "channel": "Infinite1023",
+     "status": "approved",
+     "fit": "NRHA 2 Million Dollar Sire"
+    },
+    {
+     "id": "G-aIiqTc8n8",
+     "title": "MAGNUM CHIC DREAM",
+     "channel": "videohorseworld01",
+     "status": "approved",
+     "fit": "Magnum Chic Dream profile"
+    }
+   ]
   },
   {
    "id": "horses/tell-me-about-smart-spook",
@@ -3145,7 +4756,15 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "e7YDg75S0sg",
+     "title": "Million Dollar Sire - Smart Spook",
+     "channel": "Sterling Ranch",
+     "status": "approved",
+     "fit": "Million Dollar Sire - Smart Spook (Sterling Ranch)"
+    }
+   ]
   },
   {
    "id": "horses/tell-me-about-hollywood-dun-it",
@@ -3172,7 +4791,29 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "YEJWrgRVCm8",
+     "title": "Hollywood Dun It - 2012 American Quarter Horse Hall of Fame Inductee",
+     "channel": "Official AQHA",
+     "status": "approved",
+     "fit": "AQHA HOF 2012 feature"
+    },
+    {
+     "id": "5ZQsY7DUM68",
+     "title": "A Tribute To Hollywood Dun It.....",
+     "channel": "apharedeemer",
+     "status": "approved",
+     "fit": "tribute"
+    },
+    {
+     "id": "TRgqFga0SUc",
+     "title": "HOLLYWOOD DUN IT, TODO LO QUE DEBES SABER DE UNO DE LOS MEJORES CABALLOS CUARTO DE MILLA",
+     "channel": "Cesar Gonzalez Horses And More",
+     "status": "approved",
+     "fit": "everything you need to know"
+    }
+   ]
   },
   {
    "id": "horses/tell-me-about-ebony-shines",
@@ -3199,7 +4840,15 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "ddFDQhyWhss",
+     "title": "Visita a Sterling Ranch - Casa de Smart Spook y Ebony Shines",
+     "channel": "JURARAS",
+     "status": "approved",
+     "fit": "ranch visit (home of Smart Spook and Ebony Shines, per title; Spanish)"
+    }
+   ]
   },
   {
    "id": "horses/tell-me-about-custom-crome",
@@ -3221,7 +4870,15 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "TiPsqRpbpwc",
+     "title": "Custom Crome and Mike Flarida 1993 NRHA Open Futurity Champions",
+     "channel": "Sarah Flarida",
+     "status": "approved",
+     "fit": "Custom Crome and Mike Flarida, 1993 NRHA Open Futurity champions"
+    }
+   ]
   },
   {
    "id": "horses/tell-me-about-not-ruf-at-all",
@@ -3243,7 +4900,22 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "C2bJia1hHnw",
+     "title": "Triple Crown Champion - Not Ruf At All",
+     "channel": "One Stop Media",
+     "status": "approved",
+     "fit": "Triple Crown Champion"
+    },
+    {
+     "id": "q4sdEC_5bvk",
+     "title": "Not Ruf At All and Jason Vanlandingham – 2016 NRBC Level 4 Open Champions",
+     "channel": "Quarter Horse News",
+     "status": "approved",
+     "fit": "2016 NRBC Level 4 Open champions (QHN)"
+    }
+   ]
   },
   {
    "id": "horses/tell-me-about-a-vintage-smoke",
@@ -3265,7 +4937,22 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "mpw51Q3aCAQ",
+     "title": "A Vintage Smoke Wins 2021 NRBC Open Co-Championship",
+     "channel": "Quarter Horse News",
+     "status": "approved",
+     "fit": "2021 NRBC Open co-championship (QHN)"
+    },
+    {
+     "id": "MboINZPGFO0",
+     "title": "Champion Talks with Jason Vanlandingham: 2020 NRHA Derby Level 4 Open Championship",
+     "channel": "Quarter Horse News",
+     "status": "approved",
+     "fit": "Champion Talks with Jason Vanlandingham: 2020 Derby"
+    }
+   ]
   },
   {
    "id": "horses/tell-me-about-down-right-amazing",
@@ -3282,7 +4969,43 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "41vdpVMLQC0",
+     "title": "Down Right Amazing Horse Breaks Record for Earning $1 Million at the Reining (NRHA)",
+     "channel": "Celebrities' Farm",
+     "status": "approved",
+     "fit": "record $1 million earner"
+    },
+    {
+     "id": "J7GIzBdcGU4",
+     "title": "2023 Run For A Million - Casey Deary & Down Right Amazing",
+     "channel": "Deary Performance Horses",
+     "status": "approved",
+     "fit": "2023 Run For A Million"
+    },
+    {
+     "id": "Y2EeT7rSlcE",
+     "title": "CASEY DEARY DOWN RIGHT AMAZING TAPH REINING CHAMPION 231.5",
+     "channel": "Performance Horse Central",
+     "status": "approved",
+     "fit": "champion run"
+    },
+    {
+     "id": "eKTstXJIqUw",
+     "title": "Casey Deary & Down Right Amazing - 2024 NRBC Open Derby Champions",
+     "channel": "Deary Performance Horses",
+     "status": "approved",
+     "fit": "2024 NRBC Open Derby champions"
+    },
+    {
+     "id": "KNzxFN3n77w",
+     "title": "Down Right Amazing Redefines Excellence in the Arena",
+     "channel": "Cowboy_Plus",
+     "status": "approved",
+     "fit": "feature: Redefines Excellence in the Arena"
+    }
+   ]
   },
   {
    "id": "youth/how-old-must-a-youth-be-to-join-nrha-youth",
@@ -3321,7 +5044,29 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "PwBfHKn0FZM",
+     "title": "NRHA Futurity – Cade McCutcheon – Youth Non Pro Futurity Champion",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "NRHA Futurity Youth Non Pro champion"
+    },
+    {
+     "id": "wnQ4aDw1zYk",
+     "title": "NRHA Futurity – Raeanna Thayn – USA Reining 13 & Under – NAAC 13 & Under Champion",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "NRHA Futurity 13 & Under"
+    },
+    {
+     "id": "ZQ9Vu8UoQXs",
+     "title": "NRHA Level 1 & Youth Non Pro Derby Champions: Blaze Of Glori and Kynley Bell",
+     "channel": "National Reining Horse Association",
+     "status": "approved",
+     "fit": "NRHA: Level 1 & Youth Non Pro Derby champions"
+    }
+   ]
   },
   {
    "id": "youth/what-is-the-short-stirrup-class",
@@ -3343,7 +5088,22 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "koc2Y-jrpCI",
+     "title": "2018 NRHA Futurity – Colt Mitchell – 10 & Under Short Stirrup",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "2018 NRHA Futurity 10 & Under Short Stirrup"
+    },
+    {
+     "id": "JHZ5wgFhoWU",
+     "title": "2018 NRHA Derby – Madison Pokluda – 10 Under Short Stirrup",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "2018 NRHA Derby 10 & Under Short Stirrup"
+    }
+   ]
   },
   {
    "id": "youth/what-are-the-youth-horse-ownership-and-lease-rules",
@@ -3409,7 +5169,15 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "NV1HorXN1dg",
+     "title": "NRHA Entry Level Reining for February 8, 2024 by EC Pro",
+     "channel": "Horse Radio Network",
+     "status": "approved",
+     "fit": "Horse Radio Network: NRHA Entry Level Reining"
+    }
+   ]
   },
   {
    "id": "youth/what-are-the-ride-and-slide-show-rules",
@@ -3448,7 +5216,15 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "7P6FOYLCgJ0",
+     "title": "NRHA Oceania 2024 - Green Reiner Level 1 Champion",
+     "channel": "National Reining Horse Association (NRHA) Oceania",
+     "status": "approved",
+     "fit": "NRHA: Green Reiner Level 1 champion"
+    }
+   ]
   },
   {
    "id": "youth/what-is-para-reining",
@@ -3475,7 +5251,29 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "MdLFUbcg8Ew",
+     "title": "Elizabeth Kelley & Pale Face Whiz: 2025 NRHA Derby Para Reining Champions",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "2025 NRHA Derby Para Reining champion"
+    },
+    {
+     "id": "ZSobf2TS0r4",
+     "title": "NRHA Futurity '14:  Para Reining Highlights & Interviews",
+     "channel": "Katherine Paschal",
+     "status": "approved",
+     "fit": "NRHA Futurity '14 Para Reining highlights & interviews"
+    },
+    {
+     "id": "v4IKKbHEdYE",
+     "title": "World Para Reining 2.5min",
+     "channel": "World Para Reining",
+     "status": "approved",
+     "fit": "World Para Reining"
+    }
+   ]
   }
  ]
 }
