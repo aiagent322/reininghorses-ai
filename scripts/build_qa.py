@@ -13,7 +13,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import qa_core
-import qa_part1, qa_part2, qa_part3  # noqa: F401  (importing registers the questions)
+import qa_part1, qa_part2, qa_part3, qa_part4  # noqa: F401  (importing registers the questions)
 from qa_core import QA, CATS, SRC
 
 ROOT = Path(__file__).resolve().parents[1]
