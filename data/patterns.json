@@ -1,0 +1,272 @@
+{
+ "1": {
+  "start": "run-in (the pattern starts with a run)",
+  "steps": [
+   "run at speed, left rollback",
+   "right rollback",
+   "sliding stop and back up",
+   "4 spins right",
+   "4¼ spins left",
+   "3 circles left",
+   "3 circles right",
+   "sliding stop"
+  ],
+  "n": 8
+ },
+ "2": {
+  "start": "walk or jog to the center, then walk or stop before starting",
+  "steps": [
+   "3 circles right",
+   "3 circles left",
+   "right rollback",
+   "left rollback",
+   "sliding stop and back up",
+   "4 spins right",
+   "4 spins left"
+  ],
+  "n": 7
+ },
+ "3": {
+  "start": "lope up the side of the arena (run-around start)",
+  "steps": [
+   "left rollback",
+   "right rollback",
+   "3 circles right",
+   "3 circles left",
+   "sliding stop and back up",
+   "4 spins right",
+   "4 spins left"
+  ],
+  "n": 7
+ },
+ "4": {
+  "start": "walk or jog to the center, then walk or stop before starting",
+  "steps": [
+   "3 circles right",
+   "4 spins right",
+   "3 circles left",
+   "4 spins left",
+   "figure 8",
+   "right rollback",
+   "left rollback",
+   "sliding stop and back up"
+  ],
+  "n": 8
+ },
+ "5": {
+  "start": "walk or jog to the center, then walk or stop before starting",
+  "steps": [
+   "3 circles left",
+   "4 spins left",
+   "3 circles right",
+   "4 spins right",
+   "figure 8",
+   "right rollback",
+   "left rollback",
+   "sliding stop and back up"
+  ],
+  "n": 8
+ },
+ "6": {
+  "start": "walk or jog to the center, then walk or stop before starting",
+  "steps": [
+   "4 spins right",
+   "4 spins left",
+   "3 circles left",
+   "3 circles right",
+   "right rollback",
+   "left rollback",
+   "sliding stop and back up"
+  ],
+  "n": 7
+ },
+ "7": {
+  "start": "run-in (the pattern starts with a run)",
+  "steps": [
+   "run at speed, left rollback",
+   "right rollback",
+   "sliding stop and back up",
+   "4 spins right",
+   "4¼ spins left",
+   "3 circles right",
+   "3 circles left",
+   "sliding stop"
+  ],
+  "n": 8
+ },
+ "8": {
+  "start": "walk or jog to the center, then walk or stop before starting",
+  "steps": [
+   "4 spins left",
+   "4 spins right",
+   "3 circles right",
+   "3 circles left",
+   "left rollback",
+   "right rollback",
+   "sliding stop and back up"
+  ],
+  "n": 7
+ },
+ "9": {
+  "start": "run-in (the pattern starts with a run)",
+  "steps": [
+   "sliding stop and back up",
+   "4 spins right",
+   "4¼ spins left",
+   "3 circles left",
+   "3 circles right",
+   "right rollback",
+   "left rollback",
+   "sliding stop"
+  ],
+  "n": 8
+ },
+ "A": {
+  "start": "walk or jog to the center, then walk or stop before starting",
+  "steps": [
+   "2 circles left",
+   "2 spins left",
+   "2 circles right",
+   "2 spins right",
+   "run down the right side, stop, rollback right",
+   "run down the left side, stop, back up"
+  ],
+  "n": 6
+ },
+ "B": {
+  "start": "lope up the side of the arena (run-around start)",
+  "steps": [
+   "right rollback",
+   "left rollback",
+   "2 circles left",
+   "3 spins left",
+   "2 circles right",
+   "3 spins right",
+   "sliding stop and back up"
+  ],
+  "n": 7
+ },
+ "10": {
+  "start": "run-in (the pattern starts with a run)",
+  "steps": [
+   "sliding stop and back up",
+   "4 spins right",
+   "4¼ spins left",
+   "3 circles right",
+   "3 circles left",
+   "left rollback",
+   "right rollback",
+   "sliding stop"
+  ],
+  "n": 8
+ },
+ "11": {
+  "start": "jog to the center, then walk or stop before starting",
+  "steps": [
+   "4 spins left",
+   "4 spins right",
+   "3 circles right",
+   "3 circles left",
+   "right rollback",
+   "left rollback",
+   "sliding stop and back up"
+  ],
+  "n": 7
+ },
+ "12": {
+  "start": "run-in (the pattern starts with a run)",
+  "steps": [
+   "sliding stop and back up",
+   "4 spins right",
+   "4¼ spins left",
+   "3 circles left",
+   "3 circles right",
+   "right rollback",
+   "left rollback",
+   "sliding stop"
+  ],
+  "n": 8
+ },
+ "13": {
+  "start": "walk or jog to the center, then walk or stop before starting",
+  "steps": [
+   "2 circles left",
+   "4 spins left",
+   "2 circles right",
+   "4 spins right",
+   "figure 8",
+   "right rollback",
+   "left rollback",
+   "sliding stop and back up"
+  ],
+  "n": 8
+ },
+ "14": {
+  "start": "walk or jog to the center, then walk or stop before starting",
+  "steps": [
+   "4 spins left",
+   "4 spins right",
+   "3 circles right",
+   "3 circles left",
+   "left rollback",
+   "right rollback",
+   "sliding stop and back up"
+  ],
+  "n": 7
+ },
+ "15": {
+  "start": "walk or jog to the center, then walk or stop before starting",
+  "steps": [
+   "4 spins right",
+   "4 spins left",
+   "3 circles left",
+   "3 circles right",
+   "right rollback",
+   "left rollback",
+   "sliding stop and back up"
+  ],
+  "n": 7
+ },
+ "16": {
+  "start": "run-in (the pattern starts with a run)",
+  "steps": [
+   "sliding stop and back up",
+   "4 spins left",
+   "4¼ spins right",
+   "3 circles right",
+   "3 circles left",
+   "left rollback",
+   "right rollback",
+   "sliding stop"
+  ],
+  "n": 8
+ },
+ "17": {
+  "start": "lope to the center on the left lead without stopping or breaking gait",
+  "steps": [
+   "2 circles left",
+   "4 spins left",
+   "2 circles right",
+   "4 spins right",
+   "figure 8",
+   "right rollback",
+   "left rollback",
+   "sliding stop and back up"
+  ],
+  "n": 8
+ },
+ "18": {
+  "start": "lope to the center on the left lead without stopping or breaking gait",
+  "steps": [
+   "3 circles left",
+   "4 spins left",
+   "3 circles right",
+   "4 spins right",
+   "figure 8",
+   "right rollback",
+   "left rollback",
+   "sliding stop and back up"
+  ],
+  "n": 8
+ }
+}
