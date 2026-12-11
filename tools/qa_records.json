@@ -1,6 +1,6 @@
 {
  "site": "reininghorses.ai",
- "count": 165,
+ "count": 166,
  "records": [
   {
    "id": "sport/what-is-reining",
@@ -1102,6 +1102,48 @@
      "fit": "instruction: how to teach the stop"
     }
    ]
+  },
+  {
+   "id": "maneuvers/how-do-you-teach-a-sliding-stop",
+   "category": "The Maneuvers",
+   "slug": "how-do-you-teach-a-sliding-stop",
+   "url": "https://reininghorses.ai/qa/maneuvers/how-do-you-teach-a-sliding-stop/",
+   "question": "How do you teach a sliding stop?",
+   "answer_short": "NRHA describes the stop; trainers teach it. Al Dunning, Casey Deary and Brad Barkemeyer publish their steps, from walk and trot stops to a rundown.",
+   "answer_full": "NRHA's Judges' Guide describes what a correct stop looks like (see What is a sliding stop in reining?). The how-to below comes from trainers' own published articles and video pages, each named, and these are their methods, not NRHA rules. Al Dunning's Horse & Rider article says to ask for the stop on a down stride of the leading front foot, counting the footfalls silently, so the horse has time to bring its hind legs under and drive into the ground. His cue order is to sit, drop the heels, say \"whoa,\" and then pick up the reins. Picking up the reins first makes the horse hollow its back, stiffen and brace against the bit. He says the horse needs adequate forward motion and a straight line before the stop. At a 2023 Alberta clinic reported by Horse Journals, Dunning had riders working on sliding stops first stop their horses from the word \"whoa\" alone, then with the reins only, then by simply quitting riding. He said a horse that stops all three ways should be able to perform good sliding stops. He also said stopping should work from any gait, so riders start by halting from a walk and build up to sliding stops, and that a horse that charges off in the run-down should be brought back to a trot. Brad Barkemeyer's Horse&Rider OnDemand lessons introduce the stop in stages: at the walk, the trot and the lope. The fence drill is for a horse that can already stop in a straight line at the walk, trot and lope, and is meant to help it stop and engage its hindquarters. Casey Deary, in Horse Illustrated (July 2020), describes how to ride the stop once the horse is ready. Cue clearly for a run, not a slow lope, with the horse speeding up each stride. Sit back with the shoulders behind the hips and the feet ahead of them, say \"whoa,\" and let the hindquarters drop while you stay quiet through a stride or two. The ideal stop happens on a loose rein. The article adds that most horses need a slider-type hind shoe, so talk to your farrier first, and that a horse that resists stopping should be checked for soundness, teeth, joints and comfortable equipment.",
+   "sources": [
+    {
+     "title": "NRHA Handbook, Judges' Guide (PDF)",
+     "url": "https://nrha.com/wp-content/uploads/2026/04/judgesguide.pdf",
+     "type": "nrha"
+    },
+    {
+     "title": "Al Dunning, Steps to the Stop (Horse & Rider)",
+     "url": "https://horseandrider.com/western-horse-training-tips/steps-stop-24767/",
+     "type": "trainer"
+    },
+    {
+     "title": "Tania Millen, Legendary Al Dunning Teaches Alberta Clinic (Horse Journals, September 11, 2023)",
+     "url": "https://www.horsejournals.com/riding-training/western/reining/legendary-al-dunning-teaches-alberta-clinic",
+     "type": "trainer"
+    },
+    {
+     "title": "Brad Barkemeyer, Introduction to Sliding Stops: Walk (Horse&Rider OnDemand)",
+     "url": "https://horseandrider.com/videos/introduction-to-sliding-stops-walk",
+     "type": "trainer"
+    },
+    {
+     "title": "Brad Barkemeyer, Introduction to Sliding Stops: Using the Fence (Horse&Rider OnDemand)",
+     "url": "https://horseandrider.com/?p=15066",
+     "type": "trainer"
+    },
+    {
+     "title": "Casey Deary, Master Sliding Stops in Reining (Horse Illustrated, July 2020)",
+     "url": "https://www.horseillustrated.com/reining-sliding-stop",
+     "type": "trainer"
+    }
+   ],
+   "videos": []
   },
   {
    "id": "maneuvers/what-is-a-spin-in-reining",
