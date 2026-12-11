@@ -1,7 +1,7 @@
 """Shared definitions for the reininghorses.ai /qa/ content: sources, categories and the q() helper.
 
 Every fact in the Q&A comes from a page named in SRC. Where NRHA's pages give no answer,
-nothing is stated.
+nothing is stated, unless a named trainer's published article is added to SRC (type 'trainer').
 """
 import re
 
@@ -29,6 +29,12 @@ SRC = {
     'hof': ("NRHA, Hall of Fame", "https://nrha.com/hall-fame/"),
     'rhf': ("Reining Horse Foundation", "https://reiningfoundation.com/"),
     'hof26': ("NRHA, 2026 Hall of Fame inductees", "https://nrha.com/news/national-reining-horse-association-announces-2026-hall-of-fame-inductees/"),
+    # Trainer sources: used only where NRHA publishes no method. The third element marks the type.
+    'dunning_steps': ("Al Dunning, Steps to the Stop (Horse & Rider)", "https://horseandrider.com/western-horse-training-tips/steps-stop-24767/", 'trainer'),
+    'dunning_clinic': ("Tania Millen, Legendary Al Dunning Teaches Alberta Clinic (Horse Journals, September 11, 2023)", "https://www.horsejournals.com/riding-training/western/reining/legendary-al-dunning-teaches-alberta-clinic", 'trainer'),
+    'deary': ("Casey Deary, Master Sliding Stops in Reining (Horse Illustrated, July 2020)", "https://www.horseillustrated.com/reining-sliding-stop", 'trainer'),
+    'barkemeyer_walk': ("Brad Barkemeyer, Introduction to Sliding Stops: Walk (Horse&Rider OnDemand)", "https://horseandrider.com/videos/introduction-to-sliding-stops-walk", 'trainer'),
+    'barkemeyer': ("Brad Barkemeyer, Introduction to Sliding Stops: Using the Fence (Horse&Rider OnDemand)", "https://horseandrider.com/?p=15066", 'trainer'),
     'lifeach': ("NRHA, Dan Huss and Duane Latimer Lifetime Achievement Award", "https://nrha.com/news/national-reining-horse-association-honors-dan-huss-and-duane-latimer-with-dale-wilkinson-lifetime-achievement-award/"),
 }
 

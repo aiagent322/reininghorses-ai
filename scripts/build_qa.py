@@ -133,10 +133,16 @@ def page(title, desc, path, body, schema=None, badge='Q&A', hero_title=None, her
     dest.write_text(out, encoding='utf-8')
 
 
+TRAINER_READ = 'December 11, 2026'
+is_trainer = lambda k: len(SRC[k]) > 2 and SRC[k][2] == 'trainer'
+
+
 def sources_html(keys):
+    trainer = any(is_trainer(k) for k in keys)
     items = ''.join(f'<li><a href="{esc(SRC[k][1])}" rel="noopener" target="_blank">{esc(SRC[k][0])}</a></li>' for k in keys)
-    return (f'<h2>Sources</h2><ul>{items}</ul><p class="qa-note">NRHA pages read {CHECKED}. ReiningHorses.ai is independent and not affiliated with NRHA. '
-            'The NRHA Handbook controls if anything here differs.</p>')
+    return (f'<h2>Sources</h2><ul>{items}</ul><p class="qa-note">NRHA pages read {CHECKED}. '
+            + (f'Trainer articles and video pages read {TRAINER_READ}; the training methods are the named trainers\' own, not NRHA rules. ' if trainer else '')
+            + 'ReiningHorses.ai is independent and not affiliated with NRHA. The NRHA Handbook controls if anything here differs.</p>')
 
 
 VIDEO_JS = ('<script>document.querySelectorAll(".qa-video").forEach(function(b){b.addEventListener("click",function(){var f=document.createElement("iframe");'
@@ -179,17 +185,20 @@ def question_page(item, group):
 
 def category_page(cat, group):
     title = CATS[cat][0] + ' Q&A'
+    tr = any(is_trainer(k) for x in group for k in x['keys'])
     cands = [f'{CATS[cat][1]} {len(group)} sourced answers from NRHA publications.',
              f'{CATS[cat][1]} {len(group)} sourced answers from NRHA publications, on ReiningHorses.ai.',
              f'{CATS[cat][1]} {len(group)} sourced answers from NRHA publications, from Bridle & Bit Magazine.',
              f'{CATS[cat][1]} {len(group)} questions, each answered from NRHA publications and sourced.']
+    if tr:
+        cands = [c.replace('NRHA publications', 'NRHA and named trainers') for c in cands]
     desc = next((c for c in cands if 120 <= len(c) <= 160), None)
     assert desc, (cat, [len(c) for c in cands])
     path = f'qa/{cat}/'
     rows = ''.join(f'<a href="/qa/{x["cat"]}/{x["slug"]}/">{esc(x["question"])}</a>' for x in group)
     body = (f'<p class="qa-crumb"><a href="/qa/">Q&amp;A</a> &rsaquo; {esc(CATS[cat][0])}</p>'
             f'<section class="qa-card qa-related"><h1>{esc(CATS[cat][0])}</h1><p>{esc(CATS[cat][1])}</p>{rows}'
-            f'<p class="qa-note">NRHA pages read {CHECKED}. ReiningHorses.ai is independent and not affiliated with NRHA.</p></section>')
+            f'<p class="qa-note">NRHA pages read {CHECKED}.{f" Trainer articles read {TRAINER_READ}." if tr else ""} ReiningHorses.ai is independent and not affiliated with NRHA.</p></section>')
     page(title, desc, path, body, [{'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
         {'@type': 'ListItem', 'position': 1, 'name': 'Q&A', 'item': f'{SITE}/qa/'},
         {'@type': 'ListItem', 'position': 2, 'name': CATS[cat][0], 'item': f'{SITE}/{path}'}]}], hero_title=esc(CATS[cat][0]))
@@ -208,7 +217,7 @@ def hub_page(groups):
                      f'<p class="qa-hub-desc">{esc(CATS[cat][1])}</p>{rows}</section>')
     body = (f'<section class="qa-card"><h1 style="font-size:1.3rem">Reining Horse Questions and Answers</h1>'
             f'<p>{total} short answers about reining, each tied to the 2026 NRHA Handbook or another NRHA page named under the answer. '
-            'Where NRHA publishes no answer, nothing is stated.</p>'
+            'Where NRHA publishes no answer, nothing is stated, except for training methods, which cite named trainers\' published articles.</p>'
             '<label for="qa-search" class="qa-note">Find a question</label><input id="qa-search" class="qa-search" type="search" placeholder="Search questions" aria-controls="qa-results">'
             f'<p id="qa-count" class="qa-note" aria-live="polite">{total} questions</p></section><div id="qa-results">{sections}</div>'
             '<script>var qi=document.getElementById("qa-search");qi.addEventListener("input",function(){var t=qi.value.toLowerCase().trim(),n=0;'
@@ -227,7 +236,7 @@ def records(groups):
                 'id': f'{cat}/{x["slug"]}', 'category': CATS[cat][0], 'slug': x['slug'],
                 'url': f'{SITE}/qa/{cat}/{x["slug"]}/', 'question': x['question'], 'answer_short': x['short'],
                 'answer_full': ' '.join(plain(p) for p in x['paras']),
-                'sources': [{'title': SRC[k][0], 'url': SRC[k][1], 'type': 'nrha'} for k in x['keys']],
+                'sources': [{'title': SRC[k][0], 'url': SRC[k][1], 'type': 'trainer' if is_trainer(k) else 'nrha'} for k in x['keys']],
                 'videos': VIDEOS.get(x['slug'], [])})
     return out
 
